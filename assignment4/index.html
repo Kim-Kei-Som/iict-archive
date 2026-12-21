@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="무사히 퇴근하려는 직장인의 하루를 다섯 가지 결말로 기획했다.">
+  <meta name="theme-color" content="#10151f">
+  <title>나는 오늘 상사를 묻었다 · 게임 기획안 · 김성철</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body id="top">
+<nav class="wrap bar" aria-label="주 메뉴">
+  <a class="signature" href="../index.html"><i aria-hidden="true"></i>김성철<span> / </span>정보문화기술입문</a>
+  <a href="../index.html#personal">개인 과제</a>
+  <a href="../index.html#other">가산점 · 팀</a>
+  <a class="git" href="https://github.com/kim-kei-som/iict-archive">GitHub ↗</a>
+</nav>
+<main>
+  <header class="wrap stage stage4">
+    <div class="info">
+      <p class="term">개인 과제 4 &nbsp; / &nbsp; Idea Market</p>
+      <h1>나는 오늘 상사를 묻었다</h1>
+      <p class="hint">엘리베이터부터 상사까지, 오늘 내 멘탈은 얼마나 버틸까?</p>
+      <div class="actions"><a class="call" href="#report">기획안 읽기 ↓</a><a href="../team/index.html">완성한 팀 게임 →</a></div>
+    </div>
+    <div class="piece"><a href="#report"><img class="still" src="images/commute.jpeg" alt="아이디어 마켓 기획안 읽기"></a></div>
+  </header>
+  <div id="report">
+    <div class="wrap columns">
+      <aside>
+        <h2>게임 기획안</h2>
+        <nav aria-label="보고서 목차"><a href="#part1">출근길부터 회사까지</a><a href="#part2">같은 하루, 여러 가지 결말</a><a href="#part3">구현 계획</a></nav>
+        <a class="md" href="https://github.com/kim-kei-som/iict-archive/blob/main/assignment4/README.md">GitHub에서 읽기 ↗</a>
+      </aside>
+      <article><blockquote>
+<p>퇴근까지만 참자. 엘리베이터부터 상사까지, 오늘 내 멘탈은 얼마나 버틸까?</p>
+</blockquote>
+<p><a href="./images/commute.jpeg" target="_blank" rel="noopener"><img src="./images/commute.jpeg" alt="해 질 무렵 가방을 멘 채 지하철역 앞에 서 있는 직장인" loading="lazy"></a></p>
+<p>매일 출근하는 직장인의 하루를 선택형 게임으로 기획했다. 목표는 무사히 퇴근하는 것. 집 앞 엘리베이터를 기다릴 때부터 상사에게 질문할 때까지, 사소한 선택과 우연한 사건이 쌓이면서 스트레스 지수가 달라진다.</p>
+<h2 id="part1">출근길부터 회사까지</h2>
+<p><a href="./images/story.png" target="_blank" rel="noopener"><img src="./images/story.png" alt="엘리베이터와 지하철, 상사와 동료의 선택 장면" loading="lazy"></a></p>
+<p><strong>엘리베이터</strong> 앞에서는 타이밍에 맞춰 버튼을 눌러야 한다. 택배 기사님과 함께 타거나 엘리베이터가 고장 나는 일도 생긴다.</p>
+<p><strong>지하철</strong>에서는 자리를 양보할지 결정한다. 열차가 연착되거나 역의 에스컬레이터가 고장 나는 일은 내가 잘해도 피할 수 없다.</p>
+<p><strong>회사</strong>에서는 상사의 기분을 살피며 질문할 타이밍을 고른다. 물어보면 “그걸 질문이라고 해?”라는 말을 듣고, 그냥 진행하면 “그걸 왜 안 물어보고 해?”라는 말을 들을 수도 있다.</p>
+<p>동료에게 업무를 넘기면 내 스트레스는 줄어든다. 그때 동료의 스트레스도 함께 기록한다. 당장 내 일이 줄었다고 해서 좋은 결말이 보장되지는 않는다.</p>
+<h2 id="part2">같은 하루, 여러 가지 결말</h2>
+<p><a href="./images/endings.png" target="_blank" rel="noopener"><img src="./images/endings.png" alt="기본 엔딩 세 가지와 히든 엔딩 두 가지의 시안" loading="lazy"></a></p>
+<p>세 가지 기본 엔딩은 나와 동료의 스트레스 지수에 따라 갈린다. 여기에 승진하거나, 퇴사 후 배우로 데뷔하는 히든 엔딩 두 가지를 더했다.</p>
+<p><a href="../team/index.html">B조가 완성한 게임과 소개 영상 보기</a></p>
+<h2 id="part3">구현 계획</h2>
+<ul>
+<li><code>myStress</code> 등 변수에 스트레스 지수, 동료와의 관계, 행동 기록을 저장한다. 선택의 성공과 실패, 마지막 엔딩은 조건문으로 판정한다.</li>
+<li>스트레스 지수를 갱신하는 함수와 장면을 전환하는 함수를 따로 둔다. 버튼을 클릭할 수 있는 시간을 제한하고, 시간이 지나면 다음 장면으로 넘어간다.</li>
+<li>엘리베이터 고장과 지하철 연착은 무작위로 발생하게 한다. 스트레스 막대와 표정, 효과음으로 선택의 결과를 보여 준다.</li>
+</ul>
+<p>수업 예제 중 클릭과 제한 시간은 <code>Circle Clicker</code>, 이동 범위는 <code>Constrain</code>, 조건 판정은 <code>Conditions</code>를 참고할 계획이다.</p>
+<p>이 글은 아이디어 마켓에 제출한 기획안이다. 게임 화면과 엔딩 시안은 GPT로 제작했다. 기획 당시 코드 작성과 오류 수정, 필요시 컷신 제작에도 AI를 활용할 계획을 세웠다.</p>
+</article>
+    </div>
+  </div>
+  <div class="wrap"><a class="next" href="../assignment5/index.html"><span>다음 작품 &nbsp; / &nbsp; Visualization</span><strong>주인님을 찾습니다 →</strong></a></div>
+</main>
+<footer class="bar wrap"><span>김성철 &nbsp;·&nbsp; 2026년 2학기</span><a href="../index.html#personal">작품 목록</a><a href="#top">맨 위로 ↑</a></footer>
+</body></html>

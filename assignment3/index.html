@@ -1,18 +1,79 @@
-<!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Sketch</title>
-
-    <link rel="stylesheet" type="text/css" href="style.css">
-
-    <script src="libraries/p5.min.js"></script>
-    <script src="libraries/p5.sound.min.js"></script>
-  </head>
-
-  <body>
-    <script src="sketch.js"></script>
-  </body>
-</html>
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="마우스가 다가오면 벌벌 떠는 얼굴을 버튼으로 만들었다.">
+  <meta name="theme-color" content="#10151f">
+  <title>딱밤을 피할 수 있을까? · 김성철</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body id="top">
+<nav class="wrap bar" aria-label="주 메뉴">
+  <a class="signature" href="../index.html"><i aria-hidden="true"></i>김성철<span> / </span>정보문화기술입문</a>
+  <a href="../index.html#personal">개인 과제</a>
+  <a href="../index.html#other">가산점 · 팀</a>
+  <a class="git" href="https://github.com/kim-kei-som/iict-archive">GitHub ↗</a>
+</nav>
+<main>
+  <header class="wrap stage stage3">
+    <div class="info">
+      <p class="term">개인 과제 3 &nbsp; / &nbsp; Button</p>
+      <h1>딱밤을 피할 수 있을까?</h1>
+      <p class="hint">얼굴에 마우스를 올린 뒤 클릭해 보세요. 아무 키나 누르면 처음으로 돌아갑니다.</p>
+      <div class="actions"><a href="#report" class="call">보고서 읽기 ↓</a></div>
+    </div>
+    <div class="piece"><iframe title="딱밤을 피할 수 있을까? p5.js 실행 화면" style="--w:400px;--ratio:0.8000000" srcdoc="&lt;!doctype html&gt;&lt;html lang=&quot;ko&quot;&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;title&gt;딱밤을 피할 수 있을까?&lt;/title&gt;
+&lt;style&gt;html,body,main{margin:0;width:100%;height:100%;overflow:hidden}canvas{width:100%!important;height:100%!important;display:block}&lt;/style&gt;
+&lt;main&gt;&lt;/main&gt;&lt;script src=&quot;../assets/p5.min.js&quot;&gt;&lt;/script&gt;
+&lt;script src=&quot;sketch.js&quot;&gt;&lt;/script&gt;&lt;/html&gt;"></iframe></div>
+  </header>
+  <div id="report">
+    <div class="wrap columns">
+      <aside>
+        <h2>작품 보고서</h2>
+        <nav aria-label="보고서 목차"><a href="#part1">얼굴을 버튼으로 만들기</a><a href="#part2">표정 세 가지</a><a href="#part3">클릭한 뒤 표정 유지하기</a></nav>
+        <a class="md" href="https://github.com/kim-kei-som/iict-archive/blob/main/assignment3/README.md">GitHub에서 읽기 ↗</a>
+      </aside>
+      <article><p>얼굴 자체를 버튼으로 만들었다. 웃고 있는 얼굴 위로 마우스를 가져가면 표정이 바뀌면서 벌벌 떤다. 그 상태에서 얼굴을 클릭하면 딱밤을 맞는다. 아무 키나 누르면 다시 시작할 수 있다.</p>
+<table class="art">
+<thead>
+<tr class="header">
+<th>평상시</th>
+<th>얼굴 위에 마우스를 올렸을 때</th>
+<th>얼굴을 클릭한 뒤</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="./images/face-normal.jpeg" target="_blank" rel="noopener"><img src="./images/face-normal.jpeg" alt="웃고 있는 노란 얼굴" loading="lazy"></a></td>
+<td><a href="./images/face-over.jpeg" target="_blank" rel="noopener"><img src="./images/face-over.jpeg" alt="눈과 입을 동그랗게 뜬 얼굴" loading="lazy"></a></td>
+<td><a href="./images/face-hit.jpeg" target="_blank" rel="noopener"><img src="./images/face-hit.jpeg" alt="딱밤을 맞아 얼굴이 빨개지고 눈을 찡그린 모습" loading="lazy"></a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="part1">얼굴을 버튼으로 만들기</h2>
+<p>가로 400픽셀, 세로 500픽셀의 캔버스를 파란색으로 채웠다. <code>circle()</code>로 네 모서리에 분홍색, 노란색, 민트색, 보라색 원이 일부만 보이게 그렸다. 화면 위에는 ‘딱밤을 피할 수 있을까?’라는 제목을 넣었다.</p>
+<p>딱밤을 맞았는지 기록하는 <code>gotHit</code>의 초깃값은 <code>false</code>로 정했다. 마우스가 얼굴 위에 있는지는 얼굴을 그린 사각형의 좌표와 <code>mouseX</code>, <code>mouseY</code>를 비교해 <code>overFace</code>에 저장했다.</p>
+<pre class="js"><code>let overFace =
+  mouseX &gt; 100 &amp;&amp; mouseX &lt; 300 &amp;&amp;
+  mouseY &gt; 110 &amp;&amp; mouseY &lt; 340;</code></pre>
+<h2 id="part2">표정 세 가지</h2>
+<h3 id="평상시">평상시</h3>
+<p>아직 딱밤을 맞지 않았고 마우스가 얼굴 밖에 있으면 웃는 얼굴을 그린다. <code>circle()</code>로 두 눈을, <code>arc()</code>로 웃는 입을 표현했다. 아래에는 ‘얼굴에 마우스를 올려보세요’라는 안내를 넣었다. 주먹 이모지가 마우스를 따라다니도록 하고, <code>textAlign(CENTER, CENTER)</code>로 이모지의 중심을 마우스 위치에 맞췄다.</p>
+<h3 id="마우스를-얼굴-위에-올렸을-때">마우스를 얼굴 위에 올렸을 때</h3>
+<p>얼굴색이 연해지고 눈과 입이 동그래진다. 아래 문구도 ‘설마... 누를 거야?’로 바뀐다. <code>translate(random(-3, 3), random(-3, 3))</code>으로 얼굴을 그리는 위치를 매 프레임 조금씩 옮겨 벌벌 떠는 모습을 만들었다.</p>
+<p>이때 얼굴을 그리는 부분만 <code>push()</code>와 <code>pop()</code>으로 감쌌다. 그래야 아래쪽 글씨와 마우스를 따라다니는 주먹 이모지까지 같이 떨리지 않는다.</p>
+<h3 id="딱밤을-맞았을-때">딱밤을 맞았을 때</h3>
+<p><code>gotHit</code>이 <code>true</code>이면 얼굴이 붉어진다. <code>line()</code>으로 찡그린 눈과 딱밤을 때리는 손가락, 충격을 나타내는 선을 그렸다. <code>arc()</code>로 입꼬리가 내려간 입을 그리고 이마에는 붉은 타원을 얹었다. 얼굴 옆에는 ‘악!’이라는 글씨를 넣고, 마우스 위치에는 주먹과 놀리는 표정의 이모지를 나란히 표시했다.</p>
+<h2 id="part3">클릭한 뒤 표정 유지하기</h2>
+<p><code>mousePressed()</code>에서 클릭한 위치가 얼굴 안인지 확인한다. 얼굴을 클릭했을 때만 <code>gotHit</code>을 <code>true</code>로 바꾼다. 표정을 그릴 때 이 값을 <code>overFace</code>보다 먼저 확인하기 때문에 마우스를 얼굴 밖으로 옮겨도 딱밤을 맞은 표정이 유지된다.</p>
+<p>아무 키나 누르면 <code>keyPressed()</code>에서 <code>gotHit</code>을 다시 <code>false</code>로 바꾼다. 이후에는 마우스가 어디에 있는지에 따라 다시 웃거나 벌벌 떤다.</p>
+<p><a href="./sketch.js">전체 코드 보기</a></p>
+</article>
+    </div>
+  </div>
+  <div class="wrap"><a class="next" href="../assignment4/index.html"><span>다음 작품 &nbsp; / &nbsp; Idea Market</span><strong>나는 오늘 상사를 묻었다 →</strong></a></div>
+</main>
+<footer class="bar wrap"><span>김성철 &nbsp;·&nbsp; 2026년 2학기</span><a href="../index.html#personal">작품 목록</a><a href="#top">맨 위로 ↑</a></footer>
+</body></html>

@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="아파트 미끄럼틀에서 출발해 퍼레이드 버스와 지하철 워터슬라이드를 지나 학교에 도착한다.">
+  <meta name="theme-color" content="#10151f">
+  <title>이런 등교 아니면 하고싶지 않음 · 김성철</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body id="top">
+<nav class="wrap bar" aria-label="주 메뉴">
+  <a class="signature" href="../index.html"><i aria-hidden="true"></i>김성철<span> / </span>정보문화기술입문</a>
+  <a href="../index.html#personal">개인 과제</a>
+  <a href="../index.html#other">가산점 · 팀</a>
+  <a class="git" href="https://github.com/kim-kei-som/iict-archive">GitHub ↗</a>
+</nav>
+<main>
+  <header class="wrap stage stage6">
+    <div class="info">
+      <p class="term">개인 과제 6 &nbsp; / &nbsp; What If It Existed?</p>
+      <h1>이런 등교 아니면 하고싶지 않음</h1>
+      <p class="hint">화면을 클릭하거나 스페이스바를 눌러 출발하세요. 도착 후 한 번 더 누르면 색종이가 쏟아져요. R로 다시 시작합니다.</p>
+      <div class="actions"><a href="#report" class="call">보고서 읽기 ↓</a></div>
+    </div>
+    <div class="piece"><iframe title="이런 등교 아니면 하고싶지 않음 p5.js 실행 화면" style="--w:1100px;--ratio:1.5277778" srcdoc="&lt;!doctype html&gt;&lt;html lang=&quot;ko&quot;&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;title&gt;이런 등교 아니면 하고싶지 않음&lt;/title&gt;
+&lt;style&gt;html,body,main{margin:0;width:100%;height:100%;overflow:hidden}canvas{width:100%!important;height:100%!important;display:block}&lt;/style&gt;
+&lt;main&gt;&lt;/main&gt;&lt;script src=&quot;../assets/p5.min.js&quot;&gt;&lt;/script&gt;
+&lt;script src=&quot;sketch.js&quot;&gt;&lt;/script&gt;&lt;/html&gt;"></iframe></div>
+  </header>
+  <div id="report">
+    <div class="wrap columns">
+      <aside>
+        <h2>작품 보고서</h2>
+        <nav aria-label="보고서 목차"><a href="#part1">실행 화면</a><a href="#part2">1. 기획 의도</a><a href="#part3">2. 코딩 설명</a></nav>
+        <a class="md" href="https://github.com/kim-kei-som/iict-archive/blob/main/assignment6/README.md">GitHub에서 읽기 ↗</a>
+      </aside>
+      <article><p><a href="./sketch.js">전체 소스 코드</a></p>
+<h2 id="part1">실행 화면</h2>
+<h3 id="실행-화면-1-우리-집은-미끄럼틀-출발점">실행 화면 1. 우리 집은 미끄럼틀 출발점</h3>
+<p><a href="./images/apartment.jpg" target="_blank" rel="noopener"><img src="./images/apartment.jpg" alt="우리 집은 미끄럼틀 출발점" loading="lazy"></a></p>
+<h3 id="실행-화면-2-버스는-퍼레이드-지하철은-워터슬라이드">실행 화면 2. 버스는 퍼레이드, 지하철은 워터슬라이드</h3>
+<p><a href="./images/transit.jpg" target="_blank" rel="noopener"><img src="./images/transit.jpg" alt="버스는 퍼레이드, 지하철은 워터슬라이드" loading="lazy"></a></p>
+<h3 id="실행-화면-3-드디어-도착했는데-오늘도-휴강">실행 화면 3. 드디어 도착했는데 오늘도 휴강!</h3>
+<p><a href="./images/school.jpg" target="_blank" rel="noopener"><img src="./images/school.jpg" alt="드디어 도착했는데 오늘도 휴강!" loading="lazy"></a></p>
+<h2 id="part2">1. 기획 의도</h2>
+<p>등굣길이나 출근길 하면, 피곤한 얼굴로 기다리는 엘리베이터, 만원 지하철, 무표정의 사람들이 떠오른다. 이들은 즐거움이나 행복과는 거리가 먼 모습들이다. 그래서 이 작품은 ‘매일 지나가는 등굣길이 즐겁고 행복한 하나의 놀이터 같다면 어떨까?’라는 상상에서 출발하였다. 아파트에서 내려와 교통수단을 타고 학교에 도착하는 익숙한 순서는 유지하면서도, 각 공간의 이동 방식을 상상으로 비틀고자 하였다. 아파트에서는 엘리베이터나 계단 대신 대형 미끄럼틀로 내려오고, 자동차가 있어야 할 주차장에서는 트램펄린을 타고 튀어 오른다. 도로의 버스는 퍼레이드 차량이 되고, 지하철은 튜브를 타고 이동하는 워터슬라이드가 된다.</p>
+<p>이러한 설정이 이용자에게만 일어나는 특별한 사건이 아닌, 모두가 즐겁고 행복한 시간처럼 보일 수 있도록 주변 사람들도 같은 시설에 배치하였다. 사람들이 미끄럼틀을 타거나 점프하고, 교통 구간에서도 여러 승객이 함께 물길을 따라 이동하도록 활기찬 모습으로 구성하였다. 마지막 학교에는 ‘365일 휴강’이라는 현수막을 배치하였다. 신나게 등교할 수 있을 뿐만 아니라, 학교도 휴강이라는 사실을 알게 되며, 마지막까지 이용자와 친구들은 함께 뛰며 환호한다.</p>
+<p>제목은 ‘이런 사랑 아니면 하기도 싫음’이라는 밈에서 착안하여 지었으며, ‘등교는 하기 싫지만 이렇게 갈 수 있다면 가고 싶다’는 생각을 과장하여, 이동 과정부터 도착 이후까지 계속 놀 수 있는 등굣길을 표현하려고 하였다. 하기 싫고 지루하며 가장 에너지가 떨어지는 시간을 역설적으로 활기차고 즐거운 에너지 가득한 시간이 될 수 있도록 뒤집는 것이 본 작품 기획의 본질적인 의도이다. 하기 싫고 지루한 등굣길을, 오히려 하루 중 가장 신나게 놀 수 있는 시간으로 바꾸어 보는 것이다.</p>
+<p>작품은 아파트 → 교통 구간 → 학교의 세 장면으로 이어진다. 첫 장면에서 캔버스를 클릭하거나 스페이스바를 누르면 출발하고, 이후에는 이동에 따라 장면이 자동으로 바뀐다. 학교에 도착한 뒤 클릭하거나 스페이스바를 누르면 색종이를 다시 떨어뜨릴 수 있다. R 또는 r키를 누르면 처음 상태로 돌아간다.</p>
+<p>아래 이미지는 코딩 구현 화면을 바탕으로, 기획 의도를 보다 구체적으로 묘사하기 위해 제작한 이미지이다. 제작 과정에서는 직접 구상한 장면을 구현하기 위한 도구로 LLM과 이미지 생성 도구를 일부 활용하였다. 특정 코드의 작성과 수정, 아래 이미지 제작에 도움을 받았으며, 생성된 코드를 실행하고 이미지를 검토하면서 기획 의도에 맞지 않는 부분을 조정하였다.</p>
+<p><a href="./images/concept-apartment.jpg" target="_blank" rel="noopener"><img src="./images/concept-apartment.jpg" alt="아파트 미끄럼틀과 트램펄린 구상도" loading="lazy"></a></p>
+<p><a href="./images/concept-transit.jpg" target="_blank" rel="noopener"><img src="./images/concept-transit.jpg" alt="버스 퍼레이드와 지하철 워터슬라이드 구상도" loading="lazy"></a></p>
+<p><a href="./images/concept-school.jpg" target="_blank" rel="noopener"><img src="./images/concept-school.jpg" alt="휴강 현수막을 보고 환호하는 학생들 구상도" loading="lazy"></a></p>
+<h2 id="part3">2. 코딩 설명</h2>
+<blockquote>
+<p>아래 설명과 실행 화면은 제출 당시 버전을 기준으로 한다. 공개용 <a href="./sketch.js">sketch.js</a>에서는 원본 글꼴 파일이 없어 <code>preload()</code>를 생략했다. 기기에 설치된 글꼴을 사용하므로 화면의 글꼴이 다르게 보일 수 있다.</p>
+</blockquote>
+<h3 id="1-기본-설정-및-장면-구분">(1) 기본 설정 및 장면 구분</h3>
+<h4 id="1-변수-설정">1) 변수 설정</h4>
+<p><code>scene</code>으로 아파트, 교통 구간, 학교를 구분하고, <code>moving</code>과 <code>phase</code>, <code>progress</code>로 출발 여부와 이동 단계를 나타냈다. <code>studentX</code>와 <code>studentY</code>는 이용자의 위치, <code>speedY</code>는 점프할 때의 세로 속도에 사용하였다. 배경 인물과 색종이의 값은 배열에 저장하고, 글꼴을 담을 변수도 준비하였다.</p>
+<h4 id="2-글꼴-캔버스와-장면-실행">2) 글꼴, 캔버스와 장면 실행</h4>
+<p><code>preload()</code>에서 세 가지 글꼴을 불러오고, <code>setup()</code>에서 가로 1100픽셀, 세로 720픽셀의 캔버스를 만들었다. <code>resetGame()</code>으로 처음 상태를 준비한 뒤, <code>draw()</code>에서는 <code>scene</code> 값에 맞는 장면 함수를 실행하도록 하였다. <code>animationFrame</code>은 계속 증가시켜 반복 움직임에 사용하고, 마지막에는 현재 장면의 안내를 그렸다.</p>
+<h3 id="2-고층-건물-아파트-및-놀이시설-표현">(2) 고층 건물, 아파트 및 놀이시설 표현</h3>
+<h4 id="1-공통-건물-함수-및-아파트-배경-표현">1) 공통 건물 함수 및 아파트 배경 표현</h4>
+<p><code>drawTower()</code>에서는 <code>rect()</code>와 <code>quad()</code>로 건물의 정면과 옆면을 그리고, 이중 반복문으로 층마다 창문 네 개를 배치하였다. 일정한 간격으로 분홍색 띠를 넣고, 아래에는 기단과 그림자를, 위에는 옥상과 처마를 추가하였다. 위치와 크기, 층수를 바꾸어 여러 건물에 사용할 수 있도록 하였다.</p>
+<p>이어서 아파트 장면의 파란 하늘과 구름, 주차장 바닥을 그렸다. 바닥을 먼저 채워 건물 밑에 하늘색이 남지 않도록 하였다.</p>
+<h4 id="2-아파트-배치와-창문-표현">2) 아파트 배치와 창문 표현</h4>
+<p>반복문으로 사선 방향의 주차선을 그리고, <code>drawTower()</code>로 크기가 다른 아파트 세 동을 배치하였다. 건물 사이에는 <code>quad()</code>로 연결 통로를 만들고 <code>line()</code>으로 난간을 표현하였다.</p>
+<p>이용자가 출발하는 가까운 아파트는 정면과 옆면, 옥상과 처마를 직접 그렸다. 창문을 두 열씩 배치하고 오른쪽은 출발구가 들어갈 벽면으로 남겨 두었다. 위에는 ‘등교아파트’라는 이름을 넣었다.</p>
+<h4 id="3-출발-지점-건물-입구-및-받침-표현">3) 출발 지점, 건물 입구 및 받침 표현</h4>
+<p>위층과 아래층에 어두운 출발구를 만들고 각각 분홍색과 민트색 테두리를 추가하였다. 출발구가 건물 모서리까지 이어지도록 하여 미끄럼틀이 안쪽에서 밖으로 나오는 느낌을 주었다.</p>
+<p>1층에는 유리문과 손잡이, ‘입구’ 표시와 낮은 단을 그리고 양옆에는 화단을 놓았다. 마지막에는 굵은 선으로 미끄럼틀의 받침대와 어두운 면을 그렸다.</p>
+<h4 id="4-미끄럼틀-및-트램펄린-안내판-표현">4) 미끄럼틀 및 트램펄린, 안내판 표현</h4>
+<p>굵기와 색이 다른 선을 겹쳐 짧은 민트색 미끄럼틀을 만들고 끝에 착지 매트를 배치하였다. 큰 미끄럼틀은 <code>drawSlidePath()</code>를 여러 번 호출해 짙은 그림자, 분홍색 테두리, 노란 표면과 밝은 선을 겹쳐 표현하였다.</p>
+<p>미끄럼틀 끝에는 큰 트램펄린을, 오른쪽에는 작은 트램펄린 세 개를 배치하였다. ‘등교 전용 미끄럼틀’, ‘주차 금지 / 점프 가능’이라는 안내판을 넣어 아파트와 주차장이 놀이시설로 바뀌었다는 설정을 보여주고자 하였다.</p>
+<h3 id="3-미끄럼틀-이동-및-주변-사람들-움직임">(3) 미끄럼틀 이동 및 주변 사람들 움직임</h3>
+<h4 id="1-이용자-이동-및-대사-미끄럼틀-경로">1) 이용자 이동 및 대사, 미끄럼틀 경로</h4>
+<p>이용자가 출발하면 <code>progress</code>를 증가시키고 <code>map()</code>과 <code>sin()</code>으로 위치를 계산해 미끄럼틀을 따라 내려오도록 하였다. 끝에 도착하면 <code>phase</code>를 바꾸고 <code>speedY</code>를 -14로 정해 위로 튀어 오르게 하였다. 이후에는 가로 위치와 세로 속도를 계속 바꾸어 앞으로 날아갔다가 내려오도록 했으며, 화면 오른쪽을 벗어나면 교통 장면으로 넘어간다.</p>
+<p>상단 말풍선의 대사도 <code>phase</code>에 따라 달라지게 하였다. <code>drawSlidePath()</code>에서는 짧은 <code>line()</code> 40개를 이어 미끄럼틀을 만들고, <code>sin()</code> 값을 더해 가운데가 완만하게 휘도록 하였다.</p>
+<h4 id="2-배경-사람들과-트램펄린-표현">2) 배경 사람들과 트램펄린 표현</h4>
+<p><code>slidePeople</code> 배열의 값을 조금씩 증가시켜 배경 사람들도 계속 이동하게 하였다. 일부는 짧은 미끄럼틀을, 나머지는 큰 미끄럼틀을 타고 내려온 뒤 앞으로 튕겨 나간다. 이동을 마치면 다시 출발하게 하고, 일부 인물 옆에는 ‘야호!’라는 문구를 넣었다.</p>
+<p>작은 트램펄린 위에는 사람 세 명을 놓고 <code>sin()</code>의 입력값을 다르게 주어 각자 다른 타이밍에 점프하도록 하였다. <code>drawTrampoline()</code>에서는 선으로 다리를 그리고, 여러 타원을 겹쳐 테두리와 두께, 안쪽의 뛰는 면을 표현하였다.</p>
+<h3 id="4-버스-퍼레이드와-지하철-워터슬라이드">(4) 버스 퍼레이드와 지하철 워터슬라이드</h3>
+<h4 id="1-교통-장면-배경-버스-이동-표현">1) 교통 장면 배경, 버스 이동 표현</h4>
+<p>바닥과 건물 네 동을 배치한 뒤, 기둥과 긴 사각형으로 고가도로를 그렸다. <code>paradeX</code>를 계속 줄여 버스 다섯 대가 왼쪽으로 이동하게 하고, 화면 밖으로 나간 버스는 오른쪽에서 다시 나타나도록 했다. 각 버스에는 <code>sin()</code>으로 조금씩 들썩이는 움직임을 주었다.</p>
+<p>도로 앞에는 난간을 추가하고, 아래에는 물길을 받치는 선과 지하철역의 낮은 단, 어두운 옆면을 먼저 그렸다.</p>
+<h4 id="2-물길과-승객-이동-역-앞벽과-간판">2) 물길과 승객 이동, 역 앞벽과 간판</h4>
+<p>역 안쪽 공간을 그리고, <code>drawWaterPath()</code>를 색과 굵기, 위치를 바꾸어 여러 번 호출하였다. 어두운 그림자와 파란 외벽, 청록색 물의 표면, 밝은 가장자리를 겹쳐 물길을 표현하였다. 물결과 배경 승객, 이용자의 진행값을 바꾸어 같은 경로를 따라 이동하게 하였다.</p>
+<p>그다음 역의 앞벽 일부를 덧그려 물길이 안에서 이어지는 느낌을 주고, 초록색 원과 숫자 2로 2호선을 표시하였다. 지붕은 윗면과 옆면, 처마를 이어 그렸으며, 처마 안에 ‘지하철역 : 급류행’이라는 이름을 넣었다.</p>
+<h4 id="3-수질-안내-물길-경로와-튜브-안쪽">3) 수질 안내, 물길 경로와 튜브 안쪽</h4>
+<p>화면 아래에는 물을 깨끗하게 관리한다는 문구를 넣어 지하철역을 워터파크처럼 꾸몄다. 이용자의 <code>progress</code>가 1에 도달하면 학교 장면으로 바꾸고 시작 위치를 정하였다.</p>
+<p><code>drawWaterPath()</code>에서는 짧은 선 60개를 이어 물길을 만들었다. 가로 위치는 <code>map()</code>으로, 세로 위치는 <code>sin()</code>으로 계산하였다. <code>drawWaterPassenger()</code>에서도 같은 식을 사용해 승객이나 물결이 경로를 따라가도록 하였다.</p>
+<p><code>drawTube()</code>에서는 먼저 <code>translate()</code>와 <code>scale()</code>로 기준 위치와 크기를 정하고, 여러 타원을 겹쳐 튜브의 두께와 안쪽 공간을 표현하였다. 이용자의 튜브는 분홍색으로 구분하였다.</p>
+<h4 id="4-튜브-앞부분과-퍼레이드-버스">4) 튜브 앞부분과 퍼레이드 버스</h4>
+<p>앞쪽 코드에서 그린 학생 위에 <code>arc()</code>로 튜브의 앞쪽 반원을 덧그려 다리 일부를 가렸다. 이를 통해 튜브 안에 앉아 있는 모습을 표현하고자 하였다. 양옆에는 짧은 물보라 선을 넣었다.</p>
+<p><code>drawBus()</code>에서는 사각형으로 차체와 창문을 만들고 원을 겹쳐 바퀴와 휠을 그렸다. 차체 색은 노란색과 분홍색을 번갈아 사용하였다. 지붕 위에는 학생 세 명과 난간, 깃발을 추가하고 ‘등교 퍼레이드’라는 이름을 넣어 축제 차량처럼 꾸몄다.</p>
+<h3 id="5-학교-도착-및-휴강-장면">(5) 학교 도착 및 휴강 장면</h3>
+<h4 id="1-학교-건물과-출입구">1) 학교 건물과 출입구</h4>
+<p>학교 앞 바닥에는 사선 무늬를 그리고, 중앙 건물과 양쪽 건물을 배치하였다. 중앙에는 삼각형과 <code>quad()</code>를 조합해 앞면과 경사면이 이어지는 지붕을 만들고, 원과 선으로 시계를 그렸다.</p>
+<p>아래에는 푸른 유리문과 사각형 기둥 다섯 개를 배치하였다. 계단은 아래로 갈수록 넓어지는 <code>quad()</code> 네 개를 서로 다른 명도의 색으로 겹쳐 표현하였다.</p>
+<h4 id="2-휴강-현수막-학교-주변-장식">2) 휴강 현수막, 학교 주변 장식</h4>
+<p>건물 전면에는 <code>quad()</code> 두 개를 조금 어긋나게 겹쳐 현수막과 그림자를 표현하였다. ‘365일 휴강’을 크게 넣어 학교에 도착한 순간 결말을 알 수 있도록 하였다.</p>
+<p>양옆에는 사각형과 원으로 나무를 그리고, 줄에 삼각형 깃발을 반복해 배치하였다. 학교 앞 안내판에는 ‘오늘의 수업: 없습니다.’와 ‘등교하느라 수고했어요.’라는 문구를 넣었다.</p>
+<h4 id="3-풍선-학교-도착-및-축하-효과">3) 풍선, 학교 도착 및 축하 효과</h4>
+<p>풍선 세 개의 가로 위치에 <code>sin()</code> 값을 더해 조금씩 흔들리게 하였다. 풍선은 보라색, 분홍색, 민트색으로 구분하였다. 이용자는 가로 위치를 3씩 늘리며 걸어오고, x좌표가 540에 도달하면 <code>arrived</code>를 true로 바꾸도록 하였다.</p>
+<p>주변 친구들은 서로 다른 타이밍에 점프하고, 이용자도 도착한 뒤에는 함께 뛰게 하였다. 일부 인물 옆에는 ‘휴강이다!’라는 문구를 넣었다. 도착 후에는 배열에 저장된 위치에 색종이를 그리고, 세로 위치를 계속 늘려 아래로 떨어지게 하였다. 화면 아래로 내려가면 위쪽에 다시 배치하여 축하 분위기가 이어지도록 했다.</p>
+<h3 id="6-공통-학생-캐릭터">(6) 공통 학생 캐릭터</h3>
+<p><code>drawStudent()</code>의 x와 y는 발의 위치, number는 옷 색, size는 크기를 정한다. 사각형과 선으로 몸통과 팔다리를 그리고, <code>circle()</code>과 <code>arc()</code>로 얼굴과 머리카락, 눈과 웃는 입을 표현하였다. 이용자는 분홍색 옷과 파란 가방으로 구분하였다.</p>
+<p>주변 학생들과 출발한 이용자는 팔을 위로 들게 하고, 처음 기다릴 때의 이용자는 팔을 내리도록 하였다. <code>translate()</code>와 <code>scale()</code>로 위치와 크기를 바꾸었으며, <code>push()</code>와 <code>pop()</code>을 사용해 이 변화가 다른 그림에 적용되지 않도록 했다.</p>
+<h3 id="7-제목과-화면-안내">(7) 제목과 화면 안내</h3>
+<p><code>drawHeader()</code>에서는 화면 위에 작품 제목과 장면 설명을, 아래에는 조작 방법을 표시하였다. 제목과 큰 간판에는 BlackHanSans, 대사에는 NanumPenScript, 조작 안내에는 NanumGothic을 사용하였다.</p>
+<p>오른쪽 위에는 세 장면의 이름과 번호를 놓고 현재 장면의 원을 노란색으로 채웠다. 이 함수를 마지막에 실행해 그림이나 색종이가 안내 문구를 가리지 않도록 했다.</p>
+<h3 id="8-마우스-클릭-키보드-입력-및-초기화">(8) 마우스 클릭, 키보드 입력 및 초기화</h3>
+<p><code>mousePressed()</code>에서는 클릭 위치가 캔버스 안인지 확인하고 <code>startRide()</code>를 실행한다. 첫 장면에서는 이용자가 출발하고, 학교 도착 후에는 색종이의 세로 위치를 <code>random(-500, 0)</code>으로 바꾸어 다시 떨어지게 하였다. 스페이스바를 눌렀을 때도 같은 동작이 실행된다.</p>
+<p>R 또는 r키를 누르면 <code>resetGame()</code>에서 장면과 이동 상태를 초기화하고, 인물과 색종이의 값을 다시 설정한다. 이를 통해 작품을 처음부터 다시 볼 수 있도록 하였다. 스페이스바 입력에는 <code>return false</code>를 넣어 페이지가 함께 스크롤되지 않도록 했다.</p>
+</article>
+    </div>
+  </div>
+  <div class="wrap"><a class="next" href="../snowglobe/index.html"><span>다음 작품 &nbsp; / &nbsp; LLM API</span><strong>크리스마스 스노우볼 →</strong></a></div>
+</main>
+<footer class="bar wrap"><span>김성철 &nbsp;·&nbsp; 2026년 2학기</span><a href="../index.html#personal">작품 목록</a><a href="#top">맨 위로 ↑</a></footer>
+</body></html>

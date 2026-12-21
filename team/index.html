@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="지각 위기부터 칼퇴 작전까지, 다섯 가지 미니게임을 거쳐 오늘의 영수증을 받는다.">
+  <meta name="theme-color" content="#10151f">
+  <title>나는 오늘 상사를 묻었다 · 김성철</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body id="top">
+<nav class="wrap bar" aria-label="주 메뉴">
+  <a class="signature" href="../index.html"><i aria-hidden="true"></i>김성철<span> / </span>정보문화기술입문</a>
+  <a href="../index.html#personal">개인 과제</a>
+  <a href="../index.html#other">가산점 · 팀</a>
+  <a class="git" href="https://github.com/kim-kei-som/iict-archive">GitHub ↗</a>
+</nav>
+<main>
+  <header class="wrap stage stage8">
+    <div class="info">
+      <p class="term">팀 프로젝트 &nbsp; / &nbsp; Team Project</p>
+      <h1>나는 오늘 상사를 묻었다</h1>
+      <p class="hint">B조가 함께 만든 직장인의 월요일. 기획과 제작을 총괄하고 기본 디자인과 대사를 맡았습니다. 키보드가 있는 컴퓨터에서 플레이해 보세요.</p>
+      <div class="actions"><a class="call" href="https://kim-kei-som.github.io/I-buried-my-boss-today/">게임 시작 ↗</a><a href="#report">보고서 ↓</a><a href="presentation.pdf">최종 발표 PDF ↗</a></div>
+    </div>
+    <div class="piece"><video id="video" controls playsinline preload="metadata" poster="poster.jpg" src="intro.mp4" aria-label="B조 팀 게임 소개 영상"><a href="intro.mp4">영상 열기</a></video><a class="video-label" href="intro.mp4">B조 소개 영상 · 02:16 ↗</a></div>
+  </header>
+  <div id="report">
+    <div class="wrap columns">
+      <aside>
+        <h2>작품 보고서</h2>
+        <nav aria-label="보고서 목차"><a href="#part1">선택이 남기는 흔적</a><a href="#part2">다섯 가지 미니게임</a><a href="#part3">두 가지 엔딩과 오늘의 영수증</a><a href="#part4">플레이 테스트를 거쳐 바꾼 부분</a><a href="#part5">팀과 담당 역할</a><a href="#part6">사용한 라이브러리와 글꼴</a></nav>
+        <a class="md" href="https://github.com/kim-kei-som/iict-archive/blob/main/team/README.md">GitHub에서 읽기 ↗</a>
+      </aside>
+      <article><p><a href="https://kim-kei-som.github.io/I-buried-my-boss-today/">게임 시작</a> · <a href="./intro.mp4">소개 영상</a> · <a href="./presentation.pdf">최종 발표 자료</a> · <a href="https://github.com/Kim-Kei-Som/I-buried-my-boss-today">팀 저장소</a></p>
+<p>인턴으로 일했던 경험을 바탕으로 기획한 게임이다. <a href="../assignment4/index.html">아이디어 마켓</a>에서 제안한 ‘퇴근까지만 참자’라는 설정에 팀원들의 경험을 더했다. 월요일 아침 알람을 끄는 순간부터 퇴근 직전까지, 스트레스가 100에 닿지 않게 하루를 보내는 게임이다.</p>
+<h2 id="part1">선택이 남기는 흔적</h2>
+<p>엘리베이터를 기다리면 지하철을 놓쳐 지각한다. 이때는 빈자리를 찾는 미니게임을 건너뛰고 회사로 바로 간다. 이미 기분이 상한 부장에게 질문하면 잔소리를 듣지만, 업무를 정확히 파악한 덕분에 오후에 고칠 자료는 줄어든다.</p>
+<p>동료 지수의 부탁을 들어주면 당장은 내 일이 늘어난다. 나중에 지수가 커피를 건네면서 스트레스가 내려가고, 무사히 퇴근하면 영수증에 ‘직장 동료와 썸 시작’이 찍힌다.</p>
+<p><a href="./images/monday.jpeg" target="_blank" rel="noopener"><img src="./images/monday.jpeg" alt="대사와 선택지가 함께 보이는 게임 화면" loading="lazy"></a></p>
+<h2 id="part2">다섯 가지 미니게임</h2>
+<table>
+<thead>
+<tr class="header">
+<th>장면</th>
+<th>조작 방법</th>
+<th style="text-align: right;">시간</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>잠 깨기</td>
+<td>‘5분만 더’를 피해 노란 테두리 안을 클릭한다.</td>
+<td style="text-align: right;">7초</td>
+</tr>
+<tr class="even">
+<td>빈자리 사수</td>
+<td>지하철에서 빈자리를 찾는다. 다른 승객을 누르면 2초가 줄어든다.</td>
+<td style="text-align: right;">15초</td>
+</tr>
+<tr class="odd">
+<td>자료 작성</td>
+<td>세 문장을 문장부호와 띄어쓰기까지 맞춰 입력하고 Enter를 누른다.</td>
+<td style="text-align: right;">30초</td>
+</tr>
+<tr class="even">
+<td>자료 수정</td>
+<td>기준표와 다른 값을 클릭한다. 오답을 고르면 2초가 줄어든다.</td>
+<td style="text-align: right;">15초</td>
+</tr>
+<tr class="odd">
+<td>칼퇴 작전</td>
+<td>방향키나 WASD로 상사와 가구를 피해 오른쪽 위 출구까지 간다.</td>
+<td style="text-align: right;">20초</td>
+</tr>
+</tbody>
+</table>
+<h2 id="part3">두 가지 엔딩과 오늘의 영수증</h2>
+<p>아이디어 마켓에서는 다섯 가지 결말을 제안했다. 중간 발표 때는 결말을 세 가지로 좁혔다. 30초 동안 아무것도 누르지 않으면 ‘멍 때리기 대회 우승’이 나오는 히든 엔딩도 있었다. 플레이 테스트를 거치며 이야기의 흐름과 잘 맞지 않는 이 결말을 덜어냈다.</p>
+<p>완성한 게임은 <strong>무사 퇴근</strong>과 <strong>상사 매장</strong> 두 갈래로 구성했다. 스트레스가 100에 도달하면 남은 일과를 건너뛰고 바로 상사 매장 엔딩으로 이어진다. 퇴근한 날에는 맥주를 마시고, 한계에 도달한 날에는 삽으로 흙을 덮는다.</p>
+<p>마지막에는 ‘오늘의 영수증’이 나온다. 같은 퇴근이라도 스트레스가 0이면 ‘완벽한 퇴근’, 70 이상이면 ‘간신히 퇴근’이 찍힌다. 인증 카드는 이미지로 저장하거나 QR 코드를 통해 휴대폰으로 옮길 수 있다.</p>
+<h2 id="part4">플레이 테스트를 거쳐 바꾼 부분</h2>
+<p><a href="./presentation.pdf#page=9">최종 발표 9~20쪽에서 변경 전후 화면 보기</a></p>
+<p>처음 해 보는 사람은 무엇을 목표로 해야 하는지 알기 어렵다고 했다. 시작할 때 게임의 목표를 보여 주고, 대사창이 화면을 너무 많이 차지하지 않도록 배경과 대사창의 비율을 바꿨다. 시간에 따라 배경의 밝기가 달라지고 스트레스에 따라 주인공의 표정도 바뀐다.</p>
+<p>미니게임을 더 해 보고 싶다는 의견을 받아 아침 알람 장면을 추가했다. 너무 쉬웠던 퇴근길에는 장애물을 늘렸다. 게임이 지나치게 일찍 끝나거나 너무 오래 이어지지 않도록 선택지와 미니게임의 스트레스 증감 폭도 다시 맞췄다.</p>
+<p>결말을 한눈에 알아보기 어렵다는 의견에는 엔딩마다 다른 동작과 색으로 답했다. 지수와의 선택이 마지막까지 이어지도록 연락 이벤트를 넣고, 플레이어가 직접 입력한 이름으로 결과를 간직할 수 있게 했다.</p>
+<h2 id="part5">팀과 담당 역할</h2>
+<p>김성철은 기획과 제작을 총괄했다. 게임의 흐름을 기획하고 기본 디자인과 대사를 만들었으며, 마지막 검토와 수정에 참여했다. 박서영은 추가 이미지 제작과 디자인 수정을, 이충원과 표혜림은 게임 기능 구현과 수정을 맡았다.</p>
+<p>게임은 p5.js와 Canvas 2D로 장면을 그리고 Web Audio API로 효과음을 냈다. 팀에서 먼저 기획과 디자인을 정한 뒤 이미지 제작과 코드 검토, 오류 수정에 ChatGPT를 활용했다.</p>
+<h2 id="part6">사용한 라이브러리와 글꼴</h2>
+<p><a href="https://kim-kei-som.github.io/I-buried-my-boss-today/">팀 공식 배포판</a> · <a href="./game/index.html">12월 17일 버전 실행</a></p>
+<ul>
+<li><a href="https://p5js.org/">p5.js</a> 1.10.0 · <a href="./game/licenses/LICENSE-p5.txt">LGPL 2.1</a></li>
+<li><a href="https://github.com/kazuhikoarase/qrcode-generator">Kazuhiko Arase의 QRCode</a> · <a href="https://github.com/gtanner/qrcode-terminal/tree/master/vendor/QRCode">qrcode-terminal 수록본</a> · <a href="./game/licenses/LICENSE-QRCode.txt">MIT</a></li>
+<li><a href="https://quiple.dev/font/galmuri">Galmuri</a> · <a href="./game/licenses/OFL-Galmuri.txt">SIL OFL</a></li>
+<li><a href="https://sun.fo/suit/">SUIT</a> · <a href="./game/licenses/OFL-SUIT.txt">SIL OFL</a></li>
+</ul>
+</article>
+    </div>
+  </div>
+  <div class="wrap"><a class="next" href="../assignment1/index.html"><span>다음 작품 &nbsp; / &nbsp; Photo</span><strong>비행기 창가에서 →</strong></a></div>
+</main>
+<footer class="bar wrap"><span>김성철 &nbsp;·&nbsp; 2026년 2학기</span><a href="../index.html#personal">작품 목록</a><a href="#top">맨 위로 ↑</a></footer>
+</body></html>

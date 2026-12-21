@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#211c2b">
+  <meta name="description" content="월요일, 출근부터 퇴근까지. 스트레스를 관리하며 하루를 버티는 이야기 게임.">
+  <title>나는 오늘 상사를 묻었다</title>
+  <link rel="icon" href="data:,">
+  <link rel="preload" href="assets/fonts/Galmuri11.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/Galmuri11-Bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/Galmuri14.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/SUIT-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/SUIT-Medium.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css?v=20261217-arrival-night">
+</head>
+<body>
+  <div class="game-shell">
+    <header class="topbar">
+      <button id="home-button" class="wordmark text-control" aria-label="진행을 저장하고 제목으로 돌아가기">어느 평범한 월요일</button>
+      <div class="top-controls">
+        <button id="music-button" class="text-control sound-toggle" aria-pressed="false" aria-label="배경 음악">음악</button>
+        <button id="sound-button" class="text-control sound-toggle" aria-pressed="false" aria-label="효과음">효과음</button>
+        <button id="pause-button" class="text-control" hidden>일시정지</button>
+      </div>
+    </header>
+    <main id="stage" class="stage is-title" aria-label="나는 오늘 상사를 묻었다 게임">
+      <div id="world-view" class="world-view">
+        <div id="scene-heading" class="scene-heading" hidden>
+          <p id="chapter-label" class="chapter-label"></p>
+          <span id="story-clock" class="story-clock">07:30</span>
+          <div class="player-status">
+            <div id="stress-readout" class="stress-readout" data-level="calm" role="meter" aria-label="스트레스 지수" aria-valuemin="0" aria-valuemax="100" aria-valuenow="60">
+              <span class="stress-label">스트레스</span>
+              <div class="stress-line"><strong id="stress-value">60</strong><small>/ 100</small><i id="stress-delta" class="stress-delta" aria-hidden="true"></i></div>
+              <div class="stress-bar" aria-hidden="true"><i id="stress-fill"></i></div>
+            </div>
+            <div id="status-portrait" class="portrait-tile" role="img" aria-label="주인공 상태"><span></span></div>
+          </div>
+        </div>
+        <div class="world-frame">
+          <div id="canvas-host" aria-hidden="true"></div>
+          <div class="world-cover">
+            <span class="scene-sign scene-sign-company" aria-hidden="true">진수회사</span>
+            <span class="scene-sign scene-sign-home" aria-hidden="true">은진아파트</span>
+            <div id="world-options" class="world-options" hidden></div>
+          </div>
+          <button id="dig-ground" class="dig-ground" aria-label="화단을 눌러 흙 한 삽 덮기" hidden>
+            <span id="dig-hint">흙을 덮는다</span>
+          </button>
+          <button id="beer-ground" class="beer-ground" aria-label="맥주를 눌러 한 모금 마시기" hidden>
+            <span class="beer-stage">
+              <span id="beer-glass" class="beer-glass" aria-hidden="true">
+                <svg viewBox="0 0 28 32" shape-rendering="crispEdges" focusable="false">
+                  <rect x="22" y="10" width="5" height="14" fill="#3b2a1a"/><rect x="23" y="11" width="3" height="12" fill="#e9dcc0"/><rect x="21" y="13" width="3" height="8" fill="#e7a93a"/>
+                  <rect x="3" y="6" width="19" height="24" fill="#3b2a1a"/>
+                  <rect x="4" y="7" width="17" height="22" fill="#e7a53a"/>
+                  <rect x="4" y="19" width="17" height="10" fill="#d48a22"/>
+                  <rect x="5" y="9" width="3" height="18" fill="#fbe08a" opacity=".8"/>
+                  <rect x="11" y="14" width="1" height="1" fill="#fff4c0"/><rect x="15" y="20" width="1" height="1" fill="#fff4c0"/><rect x="12" y="24" width="1" height="1" fill="#fff4c0"/><rect x="17" y="12" width="1" height="1" fill="#fff4c0"/>
+                  <rect x="2" y="3" width="21" height="5" fill="#3b2a1a"/>
+                  <rect x="3" y="4" width="19" height="4" fill="#fff9e8"/>
+                  <rect x="5" y="1" width="6" height="4" fill="#3b2a1a"/><rect x="6" y="2" width="4" height="3" fill="#fff9e8"/>
+                  <rect x="12" y="0" width="7" height="5" fill="#3b2a1a"/><rect x="13" y="1" width="5" height="4" fill="#fff9e8"/>
+                  <rect x="4" y="7" width="17" height="1" fill="#f1d9a0"/>
+                </svg>
+              </span>
+              <span id="gulp-layer" class="gulp-layer" aria-hidden="true"></span>
+            </span>
+            <span id="beer-hint" class="beer-hint">맥주를 누르세요</span>
+          </button>
+        </div>
+      </div>
+      <section id="title-screen" class="title-screen" aria-labelledby="game-title">
+        <header class="title-marquee">
+          <div>
+            <p class="eyebrow">어느 평범한 월요일</p>
+            <h1 id="game-title">나는 오늘 상사를 묻었다<span>.</span></h1>
+          </div>
+          <div class="title-departure" aria-label="월요일 오전 7시 30분">
+            <span>현재 시각</span>
+            <strong>07:30</strong>
+            <small>월요일 아침</small>
+          </div>
+        </header>
+        <div class="title-controls">
+          <div class="start-controls">
+            <button id="start-button" class="button button-primary" disabled>출근하기 <span aria-hidden="true">→</span></button>
+            <button id="continue-button" class="button button-secondary" hidden disabled>이어하기</button>
+            <button id="case-button" class="button button-secondary" disabled>장면 선택</button>
+          </div>
+          <div class="title-notes">
+            <p id="save-hint" class="quiet-note"></p>
+          </div>
+        </div>
+      </section>
+
+      <section id="dialogue" class="dialogue" hidden aria-live="polite">
+        <div id="self-portrait" class="self-portrait portrait-tile" aria-hidden="true"><span></span></div>
+        <div class="dialogue-content">
+          <div class="dialogue-main">
+            <p id="speaker" class="speaker"></p>
+            <h2 id="choice-heading" class="choice-heading" hidden></h2>
+            <p id="dialogue-text" class="dialogue-text"></p>
+            <p id="condition-line" class="condition-line"></p>
+            <p id="mini-report" class="mini-report" hidden></p>
+            <aside id="scene-prop" class="scene-prop" hidden></aside>
+          </div>
+          <div class="dialogue-side">
+            <div id="choices" class="choices" hidden></div>
+            <div id="mini-guide" class="mini-guide" hidden>
+              <p id="mini-ready-note" class="mini-route-note"></p>
+              <div class="mini-guide-heading">
+                <strong id="mini-guide-title"></strong>
+                <span id="mini-guide-controls"></span>
+              </div>
+              <p id="mini-guide-goal"></p>
+              <p id="mini-guide-warning"></p>
+              <p class="mini-guide-operation"><span class="operation-icon" aria-hidden="true"></span><span id="mini-guide-input"></span></p>
+            </div>
+            <div id="story-actions" class="story-actions" hidden>
+              <p id="action-note" class="quiet-note"></p>
+              <button id="case-exit-button" class="text-control" hidden>여기까지</button>
+              <button id="next-button" class="button button-primary">다음</button>
+            </div>
+            <div id="mini-ready-actions" class="story-actions" hidden>
+              <button id="mini-start-button" class="button button-primary">시작하기</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="mini-screen" class="mini-screen" hidden aria-labelledby="mini-title">
+        <div id="mini-inner" class="mini-inner">
+        <header class="mini-topline">
+          <div class="mini-heading-group">
+            <div id="mini-portrait" class="mini-portrait portrait-tile" aria-label="주인공의 현재 표정"><span></span></div>
+            <div><p id="mini-context" class="eyebrow"></p><h2 id="mini-title"></h2></div>
+            <div id="mini-stress" class="mini-stress" data-level="calm" aria-label="현재 스트레스 지수">
+              <span>스트레스</span><strong id="mini-stress-value">60</strong><i id="mini-stress-delta" class="stress-delta" aria-hidden="true"></i>
+              <div class="stress-bar" aria-hidden="true"><i id="mini-stress-fill"></i></div>
+            </div>
+          </div>
+          <div class="timer" role="timer" aria-label="남은 시간">
+            <span id="timer-label">남은 시간</span>
+            <div class="timer-readout"><strong id="mini-time">15.0</strong><span>초</span><i id="timer-penalty" class="timer-penalty" aria-hidden="true"></i></div>
+            <span class="timer-track" aria-hidden="true"><i></i></span>
+          </div>
+        </header>
+        <p id="mini-game-clock" class="mini-game-clock" hidden>17:59:40</p>
+        <div id="mini-container"></div>
+        <p id="mini-live" class="sr-only" aria-live="polite"></p>
+        </div>
+      </section>
+
+      <section id="receipt-screen" class="receipt-screen" hidden aria-labelledby="receipt-title">
+        <div id="receipt-fx" class="receipt-fx" aria-hidden="true"></div>
+        <div class="stress-receipt">
+          <header class="receipt-heading">
+            <span class="receipt-cup" aria-hidden="true"></span>
+            <h2 id="receipt-title" tabindex="-1">오늘의 영수증</h2>
+            <div id="receipt-stamp" class="receipt-stamp" aria-hidden="true"></div>
+          </header>
+          <div class="receipt-overview">
+            <div class="receipt-summary">
+              <div class="receipt-ending-line"><p id="receipt-ending" class="receipt-ending"></p><span id="receipt-relationship" class="relationship-note" hidden><i aria-hidden="true">♥</i><span>직장 동료와 썸 시작</span></span></div>
+              <p class="receipt-label">최종 스트레스</p>
+              <p class="receipt-value"><strong id="receipt-score">0</strong><span>/ 100</span></p>
+              <div class="receipt-meter" aria-hidden="true"><i id="receipt-level"></i></div>
+              <p id="receipt-verdict" class="receipt-verdict"></p>
+            </div>
+            <aside class="ending-share-panel" aria-label="영수증 저장">
+              <div class="ending-qr-frame"><canvas id="ending-qr" width="132" height="132" aria-label="영수증 QR 코드"></canvas></div>
+              <p id="ending-qr-note">휴대폰으로 저장</p>
+              <button type="button" id="save-ending-card" class="button button-primary">영수증 저장</button>
+            </aside>
+          </div>
+          <ol id="receipt-history" class="receipt-history" aria-label="오늘의 기록"></ol>
+        </div>
+        <div class="receipt-actions">
+          <button id="replay-button" class="button button-primary">다시 출근하기</button>
+          <button id="ending-home-button" class="button button-secondary">시작 화면</button>
+        </div>
+      </section>
+
+      <section id="ending-screen" class="ending-screen" hidden aria-labelledby="ending-title">
+        <header class="ending-ticket">
+          <div class="ending-emblem" aria-hidden="true">
+            <svg class="ending-shovel" viewBox="0 0 32 32" fill="none" shape-rendering="crispEdges"><rect x="10" y="2" width="12" height="8" stroke="currentColor" stroke-width="3"/><path d="M14 11h4v10h-4zM9 20h14v6l-7 5-7-5v-6z" fill="currentColor"/><path d="M16 22v5" stroke="#b58e75" stroke-width="2"/></svg>
+            <svg class="ending-check" viewBox="0 0 32 32" aria-hidden="true"><path d="m4 16 7 7L28 7" fill="none" stroke="currentColor" stroke-width="5"/></svg>
+          </div>
+          <div class="ending-headline">
+            <p class="eyebrow">오늘의 결말</p>
+            <h2 id="ending-title" tabindex="-1"></h2>
+            <p id="ending-subtitle" class="ending-subtitle"></p>
+          </div>
+          <dl class="ending-metrics">
+            <div><dt id="ending-clock-label">퇴근 시각</dt><dd id="ending-clock"></dd></div>
+          </dl>
+        </header>
+        <div class="ending-content">
+          <p id="ending-line" class="ending-line"></p>
+          <div id="ending-call" class="ending-call" hidden>
+            <span class="ec-icon" aria-hidden="true">📱</span>
+            <div class="ec-body"><strong id="ending-call-name"></strong><span id="ending-call-line"></span></div>
+            <span class="ec-heart" aria-hidden="true">♥</span>
+          </div>
+        </div>
+        <div class="ending-actions">
+          <button id="dig-button" class="button button-primary" hidden>삽을 든다</button>
+          <button id="beer-button" class="button button-primary" hidden>맥주 한 캔 🍺</button>
+          <button id="view-receipt" class="button button-primary">결과 보기</button>
+        </div>
+      </section>
+
+      <section id="dig-screen" class="dig-screen" hidden aria-labelledby="dig-title">
+        <div class="dig-heading">
+          <div><p class="eyebrow">마지막 삽질</p><h2 id="dig-title">이제 끝내자.</h2></div>
+          <div class="dig-progress"><span id="dig-count">0 / 10</span><meter id="dig-meter" min="0" max="10" value="0" aria-label="진행한 횟수"></meter></div>
+        </div>
+        <p id="dig-tool-label">화단을 눌러 흙 덮기</p>
+        <div class="story-actions"><button id="dig-skip-button" class="button button-secondary">넘기기</button></div>
+      </section>
+
+      <section id="beer-screen" class="dig-screen beer-screen" hidden aria-labelledby="beer-title">
+        <div class="dig-heading">
+          <div><p class="eyebrow">퇴근 후 한 캔</p><h2 id="beer-title">드디어 집이다.</h2></div>
+          <div class="dig-progress"><span id="beer-count">0 / 10</span><meter id="beer-meter" min="0" max="10" value="0" aria-label="마신 횟수"></meter></div>
+        </div>
+        <p id="beer-tool-label">맥주를 눌러 마시기</p>
+        <div class="story-actions"><p class="quiet-note">한 모금만 더.</p><button id="beer-skip-button" class="button button-secondary">넘기기</button></div>
+      </section>
+
+      <section id="pause-overlay" class="pause-overlay" hidden aria-labelledby="pause-title">
+        <p class="eyebrow">PAUSE</p><h2 id="pause-title">일시정지</h2>
+        <p>준비되면 이어서 하세요.</p>
+        <button id="resume-button" class="button button-primary">계속하기</button>
+      </section>
+      <section id="error-overlay" class="error-overlay" role="alert" hidden>
+        <h2>게임을 불러오지 못했습니다.</h2><p id="error-message"></p><button id="reload-button" class="button button-primary">다시 불러오기</button>
+      </section>
+      <p id="loading-note" class="loading-note">불러오는 중…</p>
+    </main>
+      <aside id="day-track" class="day-track" aria-label="오늘의 일정" hidden>
+        <div class="day-track-route">
+          <ol>
+            <li><svg viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true"><path d="M3 1h3v2H3zm7 0h3v2h-3zM4 3h8v1h2v8h-2v2H4v-2H2V4h2zm0 2v6h1v1h6v-1h1V5h-1V4H5v1zM7 5h2v3h2v2H7zm-3 9h2v2H4zm6 0h2v2h-2z"/></svg><span>기상</span></li>
+            <li><svg viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true"><path d="M4 1h8v1h2v10h-2v2H4v-2H2V2h2zm1 2v1h6V3zM4 5v3h3V5zm5 0v3h3V5zm-5 5v2h2v-2zm6 0v2h2v-2zm-6 4h2v2H2zm6 0h2l2 2h-2z"/></svg><span>출근</span></li>
+            <li><svg viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true"><path d="M3 1h10v14H3zm2 2v10h6V3zm1 2h4v1H6zm0 3h4v1H6zm0 3h3v1H6z"/></svg><span>자료 작성</span></li>
+            <li><svg viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true"><path d="M2 1h10v5h-2V3H4v10h5v2H2zm3 4h4v1H5zm0 3h3v1H5zm4 3 2 2 4-5 1 2-5 6-4-4z"/></svg><span>자료 수정</span></li>
+            <li><svg viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true"><path d="M3 1h10v14H3zm2 2v10h6V3zm2 5h2v2H7zM1 14h14v2H1z"/></svg><span>퇴근</span></li>
+          </ol>
+          <img id="day-track-player" class="day-track-player" alt="" aria-hidden="true">
+        </div>
+      </aside>
+  </div>
+  <dialog id="case-dialog" aria-labelledby="case-title">
+    <h2 id="case-title">장면 선택</h2>
+    <p class="quiet-note">고른 장면부터 이어서 플레이합니다.</p>
+    <nav class="case-tabs" role="tablist" aria-label="장면 종류">
+      <button id="case-tab-mini" role="tab" data-case-tab="mini" aria-controls="case-group-mini" aria-selected="true">미니게임</button>
+      <button id="case-tab-choice" role="tab" data-case-tab="choice" aria-controls="case-group-choice" aria-selected="false" tabindex="-1">이야기</button>
+    </nav>
+    <div class="case-groups">
+      <section id="case-group-mini" class="case-group" data-case-group="mini" role="tabpanel" aria-labelledby="case-tab-mini"><header class="case-chapter"><h3>미니게임</h3><p>도전할 미니게임을 고르세요.</p></header><div class="case-list">
+        <button data-case="alarm"><strong>잠 깨기</strong><span>월요일 아침, 이불 밖으로</span></button>
+        <button data-case="train"><strong>빈자리 사수</strong><span>지하철에서 자리 잡기</span></button>
+        <button data-case="typing"><strong>자료 작성</strong><span>부장에게 메일 보내기</span></button>
+        <button data-case="revision"><strong>자료 수정</strong><span>기준표와 다른 값 찾기</span></button>
+        <button data-case="escape"><strong>칼퇴 작전</strong><span>6시 전에 사무실 탈출</span></button>
+      </div></section>
+      <section id="case-group-choice" class="case-group" data-case-group="choice" role="tabpanel" aria-labelledby="case-tab-choice" hidden><header class="case-chapter"><h3>이야기</h3><p>그때 다르게 골랐다면?</p></header><div class="case-list">
+        <button data-case="elevator"><strong>엘리베이터 앞</strong><span>기다릴까, 계단으로 갈까?</span></button>
+        <button data-case="question"><strong>첫 업무</strong><span>기준을 물어볼까?</span></button>
+        <button data-case="help"><strong>지수의 부탁</strong><span>동료를 도와줄까, 내 것부터 할까?</span></button>
+      </div></section>
+    </div>
+    <button id="case-close-button" class="text-control">닫기</button>
+  </dialog>
+  <dialog id="name-dialog" class="name-dialog" aria-labelledby="name-title">
+    <form id="name-form" autocomplete="off">
+      <div class="name-dialog-top"><p class="eyebrow">월요일 07:30 · 출근 카드</p><button type="button" id="name-close" class="text-control" aria-label="이름 입력 취소하고 닫기">닫기</button></div>
+      <h2 id="name-title">이름을 입력하세요</h2>
+      <p class="quiet-note">게임에서 사용할 이름입니다. 최대 8자</p>
+      <label class="name-field">
+        <span class="name-badge" aria-hidden="true">NAME</span>
+        <input id="name-input" type="text" maxlength="8" placeholder="이름을 입력하세요" aria-label="이름" required>
+      </label>
+      <div class="confirm-actions">
+        <button type="submit" id="name-submit" class="button button-primary">확인 <span aria-hidden="true">→</span></button>
+      </div>
+    </form>
+  </dialog>
+  <dialog id="intro-dialog" class="name-dialog intro-dialog" aria-labelledby="intro-title">
+    <div class="name-dialog-top"><p class="eyebrow" id="intro-step">게임 안내</p><button type="button" id="intro-close" class="text-control" aria-label="게임 안내 닫고 시작 화면으로 돌아가기">닫기</button></div>
+    <h2 id="intro-title"></h2>
+    <div id="intro-body" class="intro-body"></div>
+    <div class="confirm-actions intro-actions">
+      <button type="button" id="intro-next" class="button button-primary">시작하기</button>
+    </div>
+  </dialog>
+  <dialog id="confirm-dialog" aria-labelledby="confirm-title">
+    <h2 id="confirm-title">새로 시작할까요?</h2>
+    <p id="confirm-text">새로 시작하면 저장된 진행 기록이 지워집니다.</p>
+    <div class="confirm-actions"><button id="confirm-cancel" class="button button-secondary">취소</button><button id="confirm-accept" class="button button-primary">새로 시작</button></div>
+  </dialog>
+  <dialog id="ending-card-dialog" class="ending-card-dialog" aria-labelledby="ending-card-title">
+    <header class="ending-card-header">
+      <h2 id="ending-card-title">오늘의 영수증</h2>
+      <button type="button" id="close-ending-card" class="text-control" aria-label="영수증 미리보기 닫기">닫기</button>
+    </header>
+    <div class="ending-card-image"><img id="ending-card-preview" alt="내 플레이 결과가 담긴 영수증"></div>
+    <p id="ending-card-status" class="ending-card-status" role="status">영수증을 만들고 있습니다.</p>
+    <div class="ending-card-actions">
+      <button type="button" id="download-ending-card" class="button button-primary">이미지 저장</button>
+      <button type="button" id="share-ending-card" class="button button-secondary" hidden>공유하기</button>
+    </div>
+  </dialog>
+  <div id="stress-fog" class="stress-fog" aria-hidden="true"><span class="fog-cloud fog-a"></span><span class="fog-cloud fog-b"></span></div>
+  <audio id="music-track" src="assets/audio/monday-bgm.mp3" preload="auto" loop hidden></audio>
+  <noscript>JavaScript를 허용해야 게임을 실행할 수 있습니다.</noscript>
+  <img id="actor-atlas" src="assets/images/monday-actors.png?v=20261217-card-pixels" alt="" hidden>
+  <script src="../../assets/p5.min.js"></script>
+  <script src="world.js?v=20261217-card-pixels"></script>
+  <script src="libraries/qrcode.js?v=20261213-scene13"></script>
+  <script src="outcome.js?v=20261217-receipt-pc"></script>
+  <script src="ending-card.js?v=20261217-card-pixels"></script>
+  <script src="sketch.js?v=20261217-arrival-night"></script>
+</body>
+</html>

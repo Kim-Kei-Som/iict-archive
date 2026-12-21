@@ -1,0 +1,40 @@
+{
+  "year": 2025,
+  "total": 167738,
+  "scope": "서울교통공사 유실물 접수 통계 중 상위 5개 품목",
+  "source": {
+    "organization": "서울교통공사",
+    "title": "서울지하철 유실물 연 16만 건…가장 많이 잃어버리는 물건은 ‘지갑’",
+    "published": "2026-03-26",
+    "url": "https://www.kric.go.kr/jsp/board/portal/sub01/railNewsDetail.jsp?p_id1=M01060101&p_id2=697380&p_id3=2026.03.26",
+    "processing": "보도자료에 명시된 실제 수치를 직접 JSON으로 옮김. 상위 5개만 포함하므로 품목 합계는 전체 접수 건수와 다름."
+  },
+  "items": [
+    {
+      "name": "지갑",
+      "count": 36387,
+      "emoji": "👛"
+    },
+    {
+      "name": "의류",
+      "count": 27226,
+      "emoji": "👕"
+    },
+    {
+      "name": "가방",
+      "count": 20662,
+      "emoji": "🎒"
+    },
+    {
+      "name": "휴대전화",
+      "count": 19966,
+      "emoji": "📱"
+    },
+    {
+      "name": "귀중품",
+      "count": 11064,
+      "emoji": "💍"
+    }
+  ]
+}
+
