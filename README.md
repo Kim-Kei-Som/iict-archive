@@ -16,6 +16,17 @@
 | [<img src="./thumbnails/hw4.png" alt="나는 오늘 상사를 묻었다 · 개인 기획안" width="235">](https://kim-kei-som.github.io/iict-archive/assignment4/) | 개인 과제 04 · 아이디어 마켓 · 기획안<br>**[나는 오늘 상사를 묻었다 · 개인 기획안](https://kim-kei-som.github.io/iict-archive/assignment4/)**<br>출근부터 퇴근까지 나와 동료가 받는 스트레스에 따라 다섯 가지 결말을 구상했다. | [읽기](./assignment4/README.md) |
 | [<img src="./thumbnails/hw5.png" alt="주인님을 찾습니다" width="235">](https://kim-kei-som.github.io/iict-archive/assignment5/) | 개인 과제 05 · 데이터 시각화<br>**[주인님을 찾습니다](https://kim-kei-som.github.io/iict-archive/assignment5/)**<br>지하철에 두고 내린 물건 다섯 개가 나란히 앉아 주인을 기다린다. | [읽기](./assignment5/README.md) |
 
+## 가산점 과제
+
+여섯 번째 개인 과제인 〈이런 등교 아니면 하고 싶지 않음〉은 퀴즈 1 가산점을 받을 수 있는 선택 과제였다.
+
+| 작품 | 소개 | 보고서 |
+| --- | --- | --- |
+| [<img src="./thumbnails/hw6.png" alt="이런 등교 아니면 하고 싶지 않음" width="235">](https://kim-kei-som.github.io/iict-archive/assignment6/) | 퀴즈 1 가산점 과제 · 상상 속 등굣길<br>**[이런 등교 아니면 하고 싶지 않음](https://kim-kei-som.github.io/iict-archive/assignment6/)**<br>현관문을 열면 미끄럼틀, 지하철역에 들어서면 워터슬라이드. 학교 가는 길을 놀이공원으로 바꿨다. | [읽기](./assignment6/README.md) |
+| [<img src="./thumbnails/hw7.png" alt="크리스마스 스노우볼" width="235">](https://kim-kei-som.github.io/iict-archive/snowglobe/) | 퀴즈 2 가산점 과제 · LLM API 실습 후 p5.js 프로젝트<br>**[크리스마스 스노우볼](https://kim-kei-som.github.io/iict-archive/snowglobe/)**<br>하루를 한 문장으로 적어 보내면 유리구슬 속에 나만의 겨울 풍경이 펼쳐진다. | [읽기](./snowglobe/README.md) |
+
+스노우볼을 실행하려면 본인의 Gemini API 키가 필요하다. 실행 화면에서 입력한 키는 페이지를 새로 고치면 지워진다. 다섯 가지 겨울 풍경은 [보고서](./snowglobe/README.md)에서 볼 수 있다.
+
 ## 팀 프로젝트
 
 [아이디어 마켓에 낸 개인 기획안](./assignment4/README.md)에서는 나와 동료의 스트레스에 따라 결말이 다섯 갈래로 나뉘었다. B조 중간 발표 때는 아홉 장면과 세 가지 결말로 줄였다. [완성한 게임](./team/README.md)에는 미니게임 다섯 개와 두 가지 결말이 있고, 마지막에 ‘오늘의 영수증’을 받는다.
@@ -26,19 +37,12 @@
 
 [게임 소개 영상](https://kim-kei-som.github.io/iict-archive/team/#video) · [최종 발표 자료](./team/presentation.pdf) · [팀 공식 배포판](https://kim-kei-som.github.io/I-buried-my-boss-today/)
 
-## 가산점 과제
-
-| 작품 | 소개 | 보고서 |
-| --- | --- | --- |
-| [<img src="./thumbnails/hw6.png" alt="이런 등교 아니면 하고 싶지 않음" width="235">](https://kim-kei-som.github.io/iict-archive/assignment6/) | 퀴즈 1 가산점 과제 · Assignment 6: What If It Existed?<br>**[이런 등교 아니면 하고 싶지 않음](https://kim-kei-som.github.io/iict-archive/assignment6/)**<br>현관문을 열면 미끄럼틀, 지하철역에 들어서면 워터슬라이드. 학교 가는 길을 놀이공원으로 바꿨다. | [읽기](./assignment6/README.md) |
-| [<img src="./thumbnails/hw7.png" alt="크리스마스 스노우볼" width="235">](https://kim-kei-som.github.io/iict-archive/snowglobe/) | 퀴즈 2 가산점 과제 · LLM API 실습 후 p5.js 프로젝트<br>**[크리스마스 스노우볼](https://kim-kei-som.github.io/iict-archive/snowglobe/)**<br>하루를 한 문장으로 적어 보내면 유리구슬 속에 나만의 겨울 풍경이 펼쳐진다. | [읽기](./snowglobe/README.md) |
-
-스노우볼을 실행하려면 본인의 Gemini API 키가 필요하다. 실행 화면에서 입력한 키는 페이지를 새로 고치면 지워진다. 다섯 가지 겨울 풍경은 [보고서](./snowglobe/README.md)에서 볼 수 있다.
-
 ## 포트폴리오 작업 기록
 
 - **학기 중 가산점 과제**로 개인 과제를 모아 GitHub Pages에 처음 올렸다.
 - **퀴즈 2 가산점 과제 1**에서 이후에 만든 작품을 추가하고, 과제별 보고서를 마크다운으로 정리했다. 개인 기획이 팀 게임으로 발전한 과정도 함께 담았다.
+
+각 작품의 실행 화면에서 한 장면을 골라 배너와 썸네일 크기에 맞게 다시 구성했다. 아이디어 마켓 표지에는 기획안에 실린 지하철역 앞 풍경을 썼다. 표지 시안과 제목 디자인에는 ChatGPT와 이미지 생성 도구를 활용했다.
 
 ## 내 컴퓨터에서 보기
 
