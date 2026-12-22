@@ -2,9 +2,9 @@
 
 B조 팀 프로젝트 · 완성 게임
 
-[작품 보기](https://kim-kei-som.github.io/iict-archive/team/) · [전체 목록](../README.md)
+[팀 프로젝트 소개](https://kim-kei-som.github.io/iict-archive/team/) · [전체 목록](../README.md)
 
-[게임 시작](./game/index.html) · [소개 영상](./intro.mp4) · [최종 발표 자료](./presentation.pdf) · [팀 저장소](https://github.com/Kim-Kei-Som/I-buried-my-boss-today)
+[게임 시작](https://kim-kei-som.github.io/I-buried-my-boss-today/) · [소개 영상](./intro.mp4) · [최종 발표 자료](./presentation.pdf) · [팀 저장소](https://github.com/Kim-Kei-Som/I-buried-my-boss-today)
 
 월요일 아침, 눈을 뜨자마자 첫 번째 고비가 찾아온다. 알람을 끌까, 딱 5분만 더 잘까?
 
@@ -81,9 +81,7 @@ HTML과 CSS로 화면을 구성하고 JavaScript로 이야기의 흐름과 스�
 
 포트폴리오 상단 배너는 팀 포스터를 바탕으로 이미지 생성 도구를 활용해 만들었다. 작품 목록에는 팀에서 제출한 썸네일을 썼다.
 
-[팀 공식 배포판](https://kim-kei-som.github.io/I-buried-my-boss-today/) · [최종 제출본 실행](./game/index.html)
-
-- [p5.js](https://p5js.org/) 1.10.0 · [LGPL 2.1](./game/licenses/LICENSE-p5.txt)
-- [Kazuhiko Arase의 QRCode](https://github.com/kazuhikoarase/qrcode-generator) · [qrcode-terminal 0.12.0 수록본](https://github.com/gtanner/qrcode-terminal/tree/master/vendor/QRCode)을 브라우저용으로 수정 · [MIT](./game/licenses/LICENSE-QRCode.txt)
-- 게임 글꼴 [Galmuri](https://quiple.dev/font/galmuri) · Lee Minseo(quiple) · [SIL OFL 1.1](./game/licenses/OFL-Galmuri.txt)
-- 안내 글꼴 [SUIT](https://sun.fo/suit/) · SUNN · [SIL OFL 1.1](./game/licenses/OFL-SUIT.txt)
+- [p5.js](https://p5js.org/) 1.10.0 · [LGPL 2.1](./licenses/LICENSE-p5.txt)
+- [Kazuhiko Arase의 QRCode](https://github.com/kazuhikoarase/qrcode-generator) · [qrcode-terminal 0.12.0 수록본](https://github.com/gtanner/qrcode-terminal/tree/master/vendor/QRCode)을 브라우저용으로 수정 · [MIT](./licenses/LICENSE-QRCode.txt)
+- 게임 글꼴 [Galmuri](https://quiple.dev/font/galmuri) · Lee Minseo(quiple) · [SIL OFL 1.1](./licenses/OFL-Galmuri.txt)
+- 안내 글꼴 [SUIT](https://sun.fo/suit/) · SUNN · [SIL OFL 1.1](./licenses/OFL-SUIT.txt)

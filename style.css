@@ -1,7 +1,7 @@
-@font-face{font-family:SUIT;src:url(team/game/assets/fonts/SUIT-Regular.woff2) format('woff2');font-display:swap}
-@font-face{font-family:SUIT;src:url(team/game/assets/fonts/SUIT-Medium.woff2) format('woff2');font-weight:500;font-display:swap}
-@font-face{font-family:SUIT;src:url(team/game/assets/fonts/SUIT-Bold.woff2) format('woff2');font-weight:700;font-display:swap}
-@font-face{font-family:Galmuri;src:url(team/game/assets/fonts/Galmuri11-Bold.woff2) format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:SUIT;src:url(assets/fonts/SUIT-Regular.woff2) format('woff2');font-display:swap}
+@font-face{font-family:SUIT;src:url(assets/fonts/SUIT-Medium.woff2) format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:SUIT;src:url(assets/fonts/SUIT-Bold.woff2) format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:Galmuri;src:url(assets/fonts/Galmuri11-Bold.woff2) format('woff2');font-weight:700;font-display:swap}
 @font-face{font-family:Winter;src:url(snowglobe/play/fonts/GlobeSerifKR-Bold.woff) format('woff');font-weight:700;font-display:swap}
 :root{color-scheme:dark;--base:#0b0c10;--light:#f6f6f8;--sub:#b2b4bf;--coral:#ff8085;--line:#292c33;--gap:clamp(16px,1.55vw,30px);--width:min(89.5%,1620px);--bar:74px}
 *{box-sizing:border-box}
@@ -282,6 +282,11 @@ table.art{table-layout:fixed}
 .topbar.solid{background:#0b0c10f5;border-bottom:1px solid #ffffff12;backdrop-filter:blur(12px)}
 .topbar [aria-current]{color:var(--coral)}
 .topbar .brand{white-space:nowrap}
+@supports not (inset:0){
+ .topbar{top:0;right:0;left:0}
+ .topbar nav{gap:0}
+ .topbar nav a[href*="#"]{margin-left:clamp(8px,2.6vw,46px)}
+}
 .rail{display:flex;align-items:stretch;transition:transform .66s cubic-bezier(.32,.12,.15,1)}
 .show{touch-action:pan-y pinch-zoom}
 .show .actions{width:fit-content}
@@ -320,7 +325,7 @@ table.art{table-layout:fixed}
 .history ol::before{content:"";width:1px;background:#454d68;position:absolute;top:10px;bottom:12px;left:4px}
 .history li{display:grid;align-items:baseline;grid-template-columns:8em auto;position:relative;margin-top:14px}
 .history li a{width:fit-content;display:flex;align-items:center;gap:3px;font-weight:700;white-space:nowrap}
-.history li a:hover,.history li:last-child a,.earlier:hover{color:var(--coral)}
+.history li a:hover,.history li:last-child strong,.earlier:hover{color:var(--coral)}
 .history li:before{content:"";position:absolute;left:-21px;top:.48em;width:9px;height:9px;border-radius:50%;background:#7c86a3;box-shadow:0 0 0 4px #181d2f}
 .history li:last-child::before{background:var(--coral)}
 .history li svg,.earlier svg{width:16px;height:16px}
