@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#0b0c10">
   <title>주인님을 찾습니다 · 김성철</title>
-  <meta name="description" content="지하철에 두고 내린 물건 다섯 개가 나란히 앉아 주인을 기다린다.">
+  <meta name="description" content="지하철 유실물 통계를 막대그래프로 그렸다. 막대를 누르면 물건마다 다른 사연을 들려준다.">
   <meta property="og:title" content="주인님을 찾습니다 · 김성철">
   <meta property="og:image" content="https://kim-kei-som.github.io/iict-archive/thumbnails/hw5.png">
   <link rel="stylesheet" href="../style.css?v=3">
@@ -26,7 +26,7 @@
    <div class="stage wrap">
     <div class="story">
      <p class="byline">개인 과제 05 · 데이터 시각화</p><h1>주인님을 찾습니다</h1>
-     <p class="help">물건에 마우스를 올리고 하나씩 눌러 보세요. 아무 키나 누르면 처음으로 돌아갑니다.</p>
+     <p class="help">물건을 하나씩 눌러 사연을 들어 보세요. 아무 키나 누르면 처음으로 돌아갑니다.</p>
      <div class="actions"><a href="#report" class="btn light"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h6l3 2 3-2h6v15h-6l-3 2-3-2H3zM12 6v15"/></svg>보고서 읽기</a></div>
     </div>
     <div class="media"><div class="frame"><iframe title="주인님을 찾습니다 p5.js 실행 화면" style="--w:600px;--ratio:0.90909091" srcdoc="&lt;!DOCTYPE html&gt;
@@ -73,10 +73,10 @@ if (typeof offlineFonts !== &#x27;undefined&#x27;) {
    <article><blockquote>
 <p>저희도 같이 내렸어야 하는 거 아닌가요...</p>
 </blockquote>
-<p>지하철에 두고 내린 물건들이 말을 할 수 있다면 주인에게 뭐라고 할까? 지하철에서 가장 많이 잃어버린 물건 다섯 가지를 의자에 나란히 앉혔다. 제각기 주인에게 하고 싶은 말이 있다. 클릭하면 기다렸다는 듯이 한마디씩 하며 우는 모습이 안쓰러우면서도 조금은 웃겼으면 했다.</p>
+<p>지하철에 두고 내린 물건이 말을 할 수 있다면 주인에게 뭐라고 할까? 유실물 접수 건수가 가장 많은 다섯 품목을 캐릭터로 그려 의자에 나란히 앉혔다. 하나씩 눌러 보면 주인에게 한마디씩 하며 눈물을 흘린다. 그 모습이 안쓰러우면서도 조금은 웃겼으면 했다.</p>
 <p><a href="./images/normal.jpeg" target="_blank" rel="noopener"><img src="./images/normal.jpeg" alt="첫 화면에서 지갑, 의류, 가방, 휴대전화, 귀중품이 나란히 주인을 기다린다" loading="lazy"></a></p>
 <h2 id="part1">물건마다 키가 다른 이유</h2>
-<p>2025년 서울교통공사에 접수된 유실물 167,738건 중 접수 건수가 가장 많은 다섯 품목을 골랐다. 서울교통공사가 발표한 수치를 LLM의 도움을 받아 <a href="./lost_items.json">JSON 파일</a>로 정리했다. 물건들이 하는 말은 직접 썼다.</p>
+<p>2025년 서울교통공사에 접수된 유실물은 모두 167,738건이다. 이 중 접수 건수가 가장 많은 다섯 품목을 골랐다. 서울교통공사가 발표한 수치를 LLM의 도움을 받아 <a href="./lost_items.json">JSON 파일</a>로 정리했다. 물건들이 하는 말은 직접 썼다.</p>
 <table>
 <thead>
 <tr class="header">
@@ -114,21 +114,21 @@ if (typeof offlineFonts !== &#x27;undefined&#x27;) {
 </tbody>
 </table>
 <p>캐릭터의 몸통이 곧 막대그래프다. <code>preload()</code>에서 <code>loadJSON()</code>으로 데이터를 불러오고, <code>setup()</code>에서 품목 목록을 <code>items</code>에 담았다. 반복문으로 접수 건수를 비교해 가장 큰 값을 <code>maxCount</code>에 저장했다.</p>
-<p>가장 많이 접수된 지갑의 키를 200픽셀로 정하고, 나머지는 접수 건수에 비례하도록 <code>map()</code>으로 높이를 구했다. 막대의 폭은 60픽셀로 통일했다. 다섯 막대가 같은 의자에 앉을 수 있게 바닥을 모두 <code>y = 500</code>에 맞추고, <code>rect()</code>에 높이를 음수로 넣어 위로 그렸다.</p>
-<p>가방과 휴대전화는 696건 차이라 키가 4픽셀도 차이 나지 않는다. 정확한 수치를 비교할 수 있도록 이모지 위에 접수 건수를 적고, <code>toLocaleString("ko-KR")</code>로 세 자리마다 쉼표를 넣었다. 의자 아래에는 물건 이름과 순위를 적었다.</p>
+<p>가장 많이 접수된 지갑의 키를 200픽셀로 정했다. 나머지 네 물건의 키는 접수 건수에 비례하도록 <code>map()</code>으로 계산했다. 막대의 폭은 60픽셀로 통일했다. 모두 같은 의자에 앉아 보이도록 막대의 아래쪽을 <code>y = 500</code>에 맞췄다. <code>rect()</code>의 높이에 음수를 넣어 막대가 위로 뻗게 했다.</p>
+<p>가방과 휴대전화의 접수 건수 차이는 696건이다. 막대의 높이로는 4픽셀도 채 안 된다. 정확한 수치를 비교할 수 있도록 이모지 위에 접수 건수를 적고, <code>toLocaleString("ko-KR")</code>로 세 자리마다 쉼표를 넣었다. 의자 아래에는 물건 이름과 순위를 적었다.</p>
 <h2 id="part2">공책에 그린 유실물</h2>
 <p>600 × 660픽셀 캔버스에 연한 종이색을 깔고 <code>line()</code>으로 공책 줄을 그었다. 제목과 빨간 밑줄은 <code>push()</code>와 <code>pop()</code> 사이에 함께 넣어 3도 기울였다. 물건마다 몸통 색을 다르게 칠하고 눈썹과 팔은 축 처지게 그렸다. 키가 작은 귀중품도 눈과 팔이 제자리에 오도록 막대 맨 위의 좌표인 <code>top</code>을 기준으로 위치를 잡았다.</p>
 <p>제목과 울음소리 ‘흑’에는 검은고딕, 물건 이름과 대사에는 나눔펜체, 통계 숫자와 안내 문구에는 나눔고딕을 썼다. 다른 컴퓨터에서도 같은 글꼴로 보이도록 세 글꼴 파일을 프로젝트에 넣고 <code>loadFont()</code>로 불러왔다. 물건 이모지만 기본 글꼴로 표시했다.</p>
 <h2 id="part3">주인에게 하고 싶은 말</h2>
-<p>마우스를 막대 위에 올리면 그 물건만 주황색으로 바뀐다. 가로는 몸통 너비만큼, 세로는 막대 맨 위부터 바닥까지 마우스가 들어왔는지 확인한다.</p>
+<p>마우스를 올린 막대만 주황색으로 바뀐다. 마우스가 캐릭터의 몸통 안에 있는지 가로와 세로 좌표로 확인한다.</p>
 <p><a href="./images/hover.jpeg" target="_blank" rel="noopener"><img src="./images/hover.jpeg" alt="가방에 마우스를 올리면 연두색 몸통이 주황색으로 바뀐다" loading="lazy"></a></p>
 <blockquote>
 <p>주인님은 지금 뭘 입고 계실까...</p>
 </blockquote>
-<p>옷을 클릭하면 제목 아래에 이 말이 뜬다. 두 눈에서 눈물이 흐르고 얼굴 옆에 ‘흑’ 소리도 나타난다. 마우스를 옆으로 옮기면 선택한 물건의 파란 몸통이 보인다.</p>
+<p>옷을 클릭하면 제목 아래에 이 말이 뜬다. 두 눈에서 눈물이 흐르고 얼굴 옆에 ‘흑’이라는 글자가 뜬다. 마우스를 옆으로 옮기면 선택한 막대가 파란색으로 보인다.</p>
 <p><a href="./images/selected.jpeg" target="_blank" rel="noopener"><img src="./images/selected.jpeg" alt="옷을 클릭한 뒤 마우스를 옮기면 파란색으로 바뀐 옷이 눈물을 흘린다" loading="lazy"></a></p>
 <p>클릭할 때는 화면을 가로로 120픽셀씩 다섯 칸으로 나눠 어느 칸을 눌렀는지 먼저 찾는다. <code>mousePressed()</code>에서 클릭한 높이가 그 칸에 있는 막대의 위아래 범위에 들어오면 품목 번호를 <code>selected</code>에 저장한다. 이 번호로 <code>comments</code> 배열에서 대사를 꺼내고, 선택한 물건의 두 눈 아래에만 파란 선을 그린다.</p>
-<p>눈물 길이인 <code>tearLength</code>는 <code>draw()</code>가 한 번 실행될 때마다 0.5픽셀씩 늘어난다. 25픽셀을 넘으면 다시 8픽셀로 줄어든다. 아무 키나 누르면 <code>keyPressed()</code>에서 <code>selected</code>를 -1, <code>tearLength</code>를 8로 되돌린다. 눈물과 ‘흑’이 사라지고 처음의 대사가 다시 나온다.</p>
+<p>눈물의 길이를 정하는 <code>tearLength</code>는 <code>draw()</code>가 한 번 실행될 때마다 0.5픽셀씩 늘어난다. 25픽셀을 넘으면 다시 8픽셀로 줄어든다. 아무 키나 누르면 <code>keyPressed()</code>에서 <code>selected</code>를 -1, <code>tearLength</code>를 8로 되돌린다. 눈물과 ‘흑’이 사라지고 처음 대사가 다시 나온다.</p>
 <h2 id="part4">자료 출처</h2>
 <p>서울교통공사, <a href="https://www.kric.go.kr/jsp/board/portal/sub01/railNewsDetail.jsp?p_id1=M01060101&amp;p_id2=697380&amp;p_id3=2026.03.26">서울지하철 유실물 연 16만 건…가장 많이 잃어버리는 물건은 ‘지갑’</a>, 철도산업정보센터, 2026년 3월 26일.</p>
 <p><a href="./sketch.js">스케치 코드 보기</a></p>

@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#0b0c10">
   <title>딱밤을 피할 수 있을까? · 김성철</title>
-  <meta name="description" content="마우스만 가까이 가도 눈이 휘둥그레지는 얼굴. 이 얼굴이 곧 버튼이다.">
+  <meta name="description" content="마우스를 올리면 겁에 질려 벌벌 떠는 얼굴 모양 버튼을 만들었다.">
   <meta property="og:title" content="딱밤을 피할 수 있을까? · 김성철">
   <meta property="og:image" content="https://kim-kei-som.github.io/iict-archive/thumbnails/hw3.png">
   <link rel="stylesheet" href="../style.css?v=3">
@@ -59,7 +59,7 @@
    <article><blockquote>
 <p>설마... 누를 거야?</p>
 </blockquote>
-<p>마우스를 따라다니는 주먹이 가까이 오면 웃고 있던 얼굴이 벌벌 떤다. 그대로 얼굴을 클릭하면 딱밤 한 대. 아무 키나 누르면 다시 시작한다.</p>
+<p>마우스를 따라 움직이는 주먹이 다가오면 웃고 있던 얼굴이 벌벌 떤다. 그대로 클릭하면 딱밤 한 대. 아무 키나 누르면 다시 시작한다.</p>
 <table class="art">
 <thead>
 <tr class="header">
@@ -77,18 +77,18 @@
 </tbody>
 </table>
 <h2 id="part1">얼굴이 곧 버튼</h2>
-<p>400 × 500픽셀 캔버스에 파란색을 깔고 위쪽에 ‘딱밤을 피할 수 있을까?’라는 제목을 넣었다. 네 모서리에는 <code>circle()</code>로 분홍, 노랑, 민트, 보라색 원을 조금씩 걸쳤다.</p>
+<p>400 × 500픽셀 캔버스에 파란색을 깔고 위쪽에 ‘딱밤을 피할 수 있을까?’라는 제목을 넣었다. 네 모서리에는 <code>circle()</code>로 분홍, 노랑, 민트, 보라색 원을 하나씩 그려 일부만 보이게 했다.</p>
 <p>가운데 네모난 얼굴이 버튼이다. 마우스 좌표 <code>mouseX</code>, <code>mouseY</code>가 이 사각형 안에 들어오면 <code>overFace</code>가 <code>true</code>가 된다.</p>
 <pre class="js"><code>let overFace =
   mouseX &gt; 100 &amp;&amp; mouseX &lt; 300 &amp;&amp;
   mouseY &gt; 110 &amp;&amp; mouseY &lt; 340;</code></pre>
 <h2 id="part2">얼굴만 떨리게 하려면</h2>
 <p>평소에는 <code>circle()</code>로 그린 동그란 눈에 <code>arc()</code>로 그린 웃는 입이 보인다. 아래에는 ‘얼굴에 마우스를 올려보세요’라고 적었다. <code>textAlign(CENTER, CENTER)</code>로 주먹 이모지의 중심을 마우스 위치에 맞췄다.</p>
-<p>마우스가 얼굴 위로 올라오면 낯빛이 옅어지고 눈과 입이 동그래진다. 그때부터 <code>translate(random(-3, 3), random(-3, 3))</code>으로 얼굴을 그릴 위치를 매 프레임 조금씩 옮긴다.</p>
+<p>얼굴에 마우스를 올리면 얼굴색이 옅어지고 눈과 입이 동그래진다. 그때부터 <code>translate(random(-3, 3), random(-3, 3))</code>으로 얼굴을 그릴 위치를 매 프레임 조금씩 옮긴다.</p>
 <p><code>push()</code>와 <code>pop()</code> 사이에 얼굴을 그리는 코드만 넣어 안내 문구와 주먹은 흔들리지 않게 했다.</p>
 <h2 id="part3">딱밤을 맞은 뒤</h2>
-<p><code>mousePressed()</code>에서 얼굴 안쪽을 클릭했는지 확인하고, 얼굴을 눌렀을 때만 <code>gotHit</code>을 <code>false</code>에서 <code>true</code>로 바꾼다. 표정을 그릴 때는 마우스 위치보다 이 값을 먼저 확인한다. 그래서 마우스를 치워도 딱밤 맞은 얼굴이 그대로 남는다.</p>
-<p>빨개진 얼굴에 <code>line()</code>으로 찡그린 눈과 손가락, 이마 주변에 튀는 선을 그렸다. <code>arc()</code>로 입꼬리를 내리고 이마엔 붉은 타원을 얹었다. 얼굴 옆에는 ‘악!’이 뜨고 주먹 옆에는 놀리는 표정의 이모지가 따라붙는다.</p>
+<p>얼굴을 클릭하면 <code>mousePressed()</code>에서 <code>gotHit</code>을 <code>true</code>로 바꾼다. 표정을 그릴 때 마우스 위치보다 이 값을 먼저 확인하므로 마우스를 치워도 딱밤 맞은 표정이 남는다.</p>
+<p>얼굴을 빨갛게 칠한 뒤 <code>line()</code>으로 질끈 감은 눈과 손가락을 그렸다. 딱밤을 맞은 자리에는 짧은 선 세 개를 그어 충격을 표현했다. <code>arc()</code>로 입꼬리를 내리고 이마엔 붉은 타원을 얹었다. 얼굴 옆에는 ‘악!’이 뜨고 주먹 옆에는 놀리는 표정의 이모지가 따라붙는다.</p>
 <p>아무 키나 누르면 <code>keyPressed()</code>에서 <code>gotHit</code>을 다시 <code>false</code>로 바꾼다. 그때도 마우스가 얼굴 위에 있다면 웃을 틈도 없이 다시 벌벌 떤다.</p>
 <p><a href="./sketch.js">전체 코드 보기</a></p>
 </article></div>

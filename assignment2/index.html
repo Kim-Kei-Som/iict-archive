@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#0b0c10">
   <title>폰 케이스 꾸미기 · 김성철</title>
-  <meta name="description" content="갤럭시 케이스를 누를 때마다 색이 바뀌고, 줄무늬가 생기거나 물방울이 흩어진다.">
+  <meta name="description" content="케이스를 누를 때마다 색이 바뀌고 줄무늬나 물방울무늬가 생긴다.">
   <meta property="og:title" content="폰 케이스 꾸미기 · 김성철">
   <meta property="og:image" content="https://kim-kei-som.github.io/iict-archive/thumbnails/hw2.png">
   <link rel="stylesheet" href="../style.css?v=3">
@@ -53,10 +53,10 @@
   <section class="reading" id="report">
    <div class="paper wrap"><aside>
     <h2>작품 보고서</h2>
-    <nav aria-label="목차"><a href="#part1">그대로 두는 부분</a><a href="#part2">클릭할 때마다 바뀌는 부분</a></nav>
+    <nav aria-label="목차"><a href="#part1">케이스와 카메라 그리기</a><a href="#part2">색과 무늬 바꾸기</a></nav>
     <a href="https://github.com/kim-kei-som/iict-archive/blob/main/assignment2/README.md" class="source">GitHub에서 읽기 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a>
    </aside>
-   <article><p>평소 쓰는 갤럭시를 모델로 케이스 뒷면을 그렸다. 화면을 한 번 누를 때마다 바탕색과 무늬가 바뀐다. 같은 물방울무늬가 연달아 나와도 크기와 위치가 달라서 매번 조금씩 다른 케이스가 된다.</p>
+   <article><p>평소에 쓰는 갤럭시를 보며 케이스 뒷면을 그렸다. 화면을 누르면 케이스의 색과 무늬가 바뀐다. 물방울무늬가 연달아 나와도 크기와 위치가 달라진다.</p>
 <table class="art">
 <thead>
 <tr class="header">
@@ -71,11 +71,11 @@
 </tr>
 </tbody>
 </table>
-<h2 id="part1">그대로 두는 부분</h2>
-<p>400 × 630픽셀 캔버스에 그림자부터 그리고 그 위에 케이스를 얹었다. 모서리를 둥글게 만들려고 <code>rect()</code>의 마지막 값에 25를 넣었다.</p>
+<h2 id="part1">케이스와 카메라 그리기</h2>
+<p>400 × 630픽셀 캔버스에 그림자부터 그리고 그 위에 케이스를 얹었다. 모서리를 둥글게 하려고 <code>rect()</code>의 마지막 인수로 25를 넘겼다.</p>
 <p>왼쪽 위 카메라 자리에도 <code>rect()</code>로 작은 사각형을 그렸다. 그 안에 <code>circle()</code>로 렌즈 세 개를 세로로 나란히 놓고, 맨 위 렌즈 옆에는 작은 플래시를 달았다.</p>
-<h2 id="part2">클릭할 때마다 바뀌는 부분</h2>
-<p>바탕색과 무늬 색을 따로 정할 수 있도록 빨강, 초록, 파랑 값을 두 묶음으로 나눴다. 물방울을 어디에 얼마나 크게 그릴지, 어떤 무늬를 쓸지도 변수에 담았다.</p>
+<h2 id="part2">색과 무늬 바꾸기</h2>
+<p>케이스와 무늬의 색을 따로 바꾸려고 각각의 RGB 값을 변수에 저장했다. 무늬의 종류와 물방울의 위치, 지름도 변수로 정했다.</p>
 <table>
 <thead>
 <tr class="header">
@@ -106,12 +106,12 @@
 </tr>
 </tbody>
 </table>
-<p>클릭하면 <code>mousePressed()</code>에서 <code>int(random(1, 3))</code>으로 1과 2 중 하나를 뽑는다. 이 숫자를 <code>caseStyle</code>에 넣고 <code>if</code>문으로 무늬를 고른다.</p>
+<p>화면을 클릭하면 <code>mousePressed()</code>에서 <code>int(random(1, 3))</code>으로 1과 2 중 하나를 뽑아 <code>caseStyle</code>에 저장한다. 이 값에 따라 <code>if</code>문에서 그릴 무늬를 정한다.</p>
 <ul>
 <li><strong>1이 나오면 줄무늬.</strong> <code>line()</code>으로 오른쪽 위를 향하는 선 네 개를 나란히 긋는다.</li>
 <li><strong>2가 나오면 물방울무늬.</strong> <code>circle()</code>로 첫 번째 원을 <code>(decoX, decoY)</code>에 그린다. 이 원을 기준으로 나머지 세 원의 위치를 정하고, 네 원의 지름은 모두 <code>decoSize</code>로 맞춘다.</li>
 </ul>
-<p>두 무늬에 쓰는 색은 같은 변수에서 가져온다. <code>random()</code>으로 두 색과 물방울의 위치, 지름을 클릭할 때마다 새로 뽑는다.</p>
+<p>케이스와 무늬의 색은 클릭할 때마다 <code>random()</code>으로 새로 정한다. 물방울은 위치와 지름도 함께 바꾼다.</p>
 <p><a href="./sketch.js">전체 코드 보기</a></p>
 </article></div>
   </section>
