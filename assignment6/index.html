@@ -8,16 +8,16 @@
   <meta name="description" content="현관문을 열면 미끄럼틀, 지하철역에 들어서면 워터슬라이드. 학교 가는 길을 놀이공원으로 바꿨다.">
   <meta property="og:title" content="이런 등교 아니면 하고 싶지 않음 · 김성철">
   <meta property="og:image" content="https://kim-kei-som.github.io/iict-archive/thumbnails/hw6.png">
-  <link rel="stylesheet" href="../style.css?v=2">
+  <link rel="stylesheet" href="../style.css?v=3">
 </head>
-<body class="detail" id="top">
+<body class="detail" id="top" data-group="bonus">
 <a class="skip" href="#main">본문으로 건너뛰기</a>
 <header class="topbar">
  <nav class="wrap" aria-label="주 메뉴">
   <a class="brand" href="../index.html" aria-label="김성철 포트폴리오 홈"><svg viewBox="0 0 36 32" class="logo" aria-hidden="true"><path fill="#ff777a" d="M1 8 12 2v22l-11 6zM15 2l20 14-20 14V20l6-4-6-4z"/></svg>김성철</a>
   <a href="../index.html#personal">개인 과제</a>
-  <a href="../team/index.html">팀 프로젝트</a>
-  <a href="../snowglobe/index.html">가산점 과제</a>
+  <a href="../index.html#team">팀 프로젝트</a>
+  <a href="../index.html#bonus">가산점 과제</a>
   <a class="github" href="https://github.com/kim-kei-som/iict-archive">GitHub <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a>
  </nav>
 </header>
@@ -25,14 +25,43 @@
   <section class="screen p6" style="--image:url('../thumbnails/hw6.png')">
    <div class="stage wrap">
     <div class="story">
-     <p class="byline">개인 과제 06 · 상상 속 등굣길</p><h1>이런 등교 아니면 <br>하고 싶지 않음</h1>
-     <p class="help">화면을 누르면 출발합니다. 학교에 도착한 뒤 한 번 더 눌러 보세요. R을 누르면 집으로 돌아갑니다.</p>
+     <p class="byline">퀴즈 1 가산점 과제 · Assignment 6: What If It Existed?</p><h1>이런 등교 아니면 <br>하고 싶지 않음</h1>
+     <p class="help">클릭하거나 스페이스바를 누르면 출발합니다. 학교에 도착한 뒤 한 번 더 눌러 보세요. R을 누르면 집으로 돌아갑니다.</p>
      <div class="actions"><a href="#report" class="btn light"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h6l3 2 3-2h6v15h-6l-3 2-3-2H3zM12 6v15"/></svg>보고서 읽기</a></div>
     </div>
-    <div class="media"><div class="frame"><iframe title="이런 등교 아니면 하고 싶지 않음 p5.js 실행 화면" style="--w:1100px;--ratio:1.5277778" srcdoc="&lt;!doctype html&gt;&lt;html lang=&quot;ko&quot;&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;title&gt;이런 등교 아니면 하고 싶지 않음&lt;/title&gt;
-&lt;style&gt;html,body,main{margin:0;width:100%;height:100%;overflow:hidden}canvas{width:100%!important;height:100%!important;display:block}&lt;/style&gt;
-&lt;main&gt;&lt;/main&gt;&lt;script src=&quot;../assets/p5.min.js&quot;&gt;&lt;/script&gt;
-&lt;script src=&quot;sketch.js&quot;&gt;&lt;/script&gt;&lt;/html&gt;"></iframe></div><div class="media-tools"><button id="again"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10a8.2 8.2 0 1 1 1 7M4 4v6h6"/></svg>처음부터</button><button id="zoom" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9V3h6M15 3h6v6M21 15v6h-6M9 21H3v-6"/></svg><span>크게 보기</span></button></div></div>
+    <div class="media"><div class="frame"><iframe title="이런 등교 아니면 하고 싶지 않음 p5.js 실행 화면" style="--w:1100px;--ratio:1.52777778" srcdoc="&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;ko&quot;&gt;
+  &lt;head&gt;
+    &lt;meta charset=&quot;utf-8&quot; /&gt;
+    &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+
+    &lt;title&gt;이런 등교 아니면 하고 싶지 않음&lt;/title&gt;
+
+    &lt;link rel=&quot;stylesheet&quot; type=&quot;text/css&quot; href=&quot;style.css&quot;&gt;
+
+    &lt;script src=&quot;libraries/p5.min.js&quot;&gt;&lt;/script&gt;
+    &lt;script src=&quot;libraries/p5.sound.min.js&quot;&gt;&lt;/script&gt;
+  &lt;style&gt;html,body,main{width:100%;height:100%;overflow:hidden}canvas{width:100%!important;height:100%!important}&lt;/style&gt;&lt;/head&gt;
+
+  &lt;body&gt;
+    &lt;script src=&quot;sketch.js&quot;&gt;&lt;/script&gt;
+  &lt;script&gt;
+if (document.baseURI.startsWith(&#x27;file:&#x27;)) {
+  document.write(&#x27;&lt;script src=&quot;../assets/offline-fonts.js&quot;&gt;&lt;\/script&gt;&#x27;)
+}
+&lt;/script&gt;
+&lt;script&gt;
+if (typeof offlineFonts !== &#x27;undefined&#x27;) {
+  window.preload = function () {
+    
+    titleFont = loadFont(offlineFonts[&#x27;BlackHanSans-Regular.ttf&#x27;])
+    myFont = loadFont(offlineFonts[&#x27;NanumPenScript-Regular.ttf&#x27;])
+    infoFont = loadFont(offlineFonts[&#x27;NanumGothic-Regular.ttf&#x27;])
+  }
+}
+&lt;/script&gt;&lt;/body&gt;
+&lt;/html&gt;
+"></iframe></div><div class="media-tools"><button id="again"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10a8.2 8.2 0 1 1 1 7M4 4v6h6"/></svg>처음부터</button><button id="zoom" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9V3h6M15 3h6v6M21 15v6h-6M9 21H3v-6"/></svg><span>크게 보기</span></button></div></div>
    </div>
   </section>
   <section class="reading" id="report">
@@ -83,20 +112,19 @@
 <h3 id="조작과-안내">조작과 안내</h3>
 <p><code>mousePressed()</code>에서 캔버스 안을 클릭했는지 확인한 뒤 <code>startRide()</code>를 실행한다. 스페이스바를 눌러도 같은 함수가 실행된다. 이때 <code>return false</code>로 페이지가 함께 스크롤되는 걸 막았다. <code>R</code>이나 <code>r</code>을 누르면 <code>resetGame()</code>이 장면과 이동 상태를 처음으로 되돌린다.</p>
 <p>제목과 장면 설명은 위에, 조작법은 아래에 두었다. 오른쪽 위의 동그라미 세 개 중 현재 장면만 노란색으로 표시했다. <code>drawHeader()</code>를 맨 마지막에 호출해서 색종이가 떨어져도 글씨가 가려지지 않는다.</p>
-<blockquote>
-<p>과제를 제출할 때는 <code>preload()</code>로 글꼴 세 가지를 불러왔다. 제목과 간판은 Black Han Sans, 대사는 나눔손글씨 펜, 조작 안내는 나눔고딕으로 썼다. 공개용 <a href="./sketch.js">sketch.js</a>에는 원본 글꼴 파일이 없어 기기의 기본 글꼴을 쓴다. 위 실행 화면과 글씨가 조금 다를 수 있다.</p>
-</blockquote>
+<p><code>preload()</code>에서 글꼴 세 가지를 불러온다. 제목과 간판은 검은고딕(Black Han Sans), 대사는 나눔손글씨 펜, 조작 안내는 나눔고딕으로 썼다.</p>
 <h2 id="part5">그림으로 다시 본 등굣길</h2>
 <p>코드로 만든 세 장면을 바탕으로, 처음 상상했던 등굣길을 좀 더 자세히 그려 봤다. 일부 코드를 작성하고 수정할 때는 LLM의 도움을 받았고 아래 그림은 이미지 생성 도구로 제작했다. 코드를 실행해 보고 그림도 하나씩 살펴보면서 처음 구상과 다른 부분은 고쳤다.</p>
 <p><a href="./images/concept-apartment.jpg" target="_blank" rel="noopener"><img src="./images/concept-apartment.jpg" alt="아파트 미끄럼틀과 트램펄린 구상도" loading="lazy"></a></p>
 <p><a href="./images/concept-transit.jpg" target="_blank" rel="noopener"><img src="./images/concept-transit.jpg" alt="퍼레이드 버스와 지하철 워터슬라이드 구상도" loading="lazy"></a></p>
 <p><a href="./images/concept-school.jpg" target="_blank" rel="noopener"><img src="./images/concept-school.jpg" alt="휴강 현수막을 보고 환호하는 학생들 구상도" loading="lazy"></a></p>
-<p>포트폴리오 표지는 위 구상도 중 아파트 미끄럼틀 장면을 바탕으로 이미지 생성 도구를 활용해 새로 만들었다.</p>
+<p><a href="../assets/OFL.txt">글꼴 사용 안내</a></p>
 </article></div>
   </section>
-  <div class="wrap other"><a href="../index.html#personal" class="source"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h7v6H3zM14 4h7v6h-7zM3 14h7v6H3zM14 14h7v6h-7z"/></svg>전체 작품</a>
-   <a href="../team/index.html"><span>다음 작품</span><strong>나는 오늘 상사를 묻었다</strong><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></a>
-  </div>
+  <nav aria-label="작품 이동" class="wrap other"><a href="../team/index.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14.5 5-7 7 7 7"/></svg><div><span>이전 작품</span><strong>나는 오늘 상사를 묻었다 · 완성 게임</strong></div></a>
+   <a href="../index.html#bonus" class="source" aria-label="작품 목록"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h7v6H3zM14 4h7v6h-7zM3 14h7v6H3zM14 14h7v6h-7z"/></svg><b>작품 목록</b></a>
+   <a href="../snowglobe/index.html"><div><span>다음 작품</span><strong>크리스마스 스노우볼</strong></div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></a>
+  </nav>
  </main><script>
 const box = document.querySelector('.media')
 const frame = box.querySelector('iframe')
@@ -125,5 +153,6 @@ frame.addEventListener('load',bindKeys)
 </script>
 <footer class="wrap"><div>김성철 <span>정보문화기술입문 &nbsp;·&nbsp; 2026년 2학기</span></div>
  <a href="https://github.com/kim-kei-som/iict-archive">GitHub <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a><a href="#top">맨 위로 ↑</a></footer>
+<script src="../assets/menu.js"></script>
 </body>
 </html>

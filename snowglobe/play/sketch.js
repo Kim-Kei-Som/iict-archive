@@ -22,33 +22,6 @@ function setup() {
   createCanvas(896,584).parent("picture");
   frameRate(24);
   noSmooth();
-  // 아카이브에서는 키 없이 다섯 장면을 먼저 둘러볼 수 있다.
-  const choices = document.querySelectorAll(".feelings button");
-  function preview(kind) {
-    mood = kind;
-    el("previewMood").textContent = mood;
-    el("previewPlace").textContent = skies[mood];
-    el("globe").setAttribute("aria-label", skies[mood] + " 스노우볼 흔들기");
-    for (const button of choices) button.setAttribute("aria-pressed", String(button.textContent === kind));
-    if (paused) redraw();
-    else shake = 1;
-  }
-  for (const button of choices) button.onclick = () => preview(button.textContent);
-  el("useGemini").onclick = () => {
-    el("tour").hidden = true;
-    el("keyForm").hidden = el("showTour").hidden = false;
-    el("hint").textContent = "키는 새로고침하면 지워져요.";
-    el("apiKey").focus();
-  };
-  el("showTour").onclick = () => {
-    apiKey = "";
-    el("apiKey").value = el("sentence").value = "";
-    el("feedback").textContent = el("comment").textContent = "";
-    for (const id of ["showTour","settings","inputForm","keyForm","reply","alternative"]) el(id).hidden = true;
-    el("tour").hidden = el("intro").hidden = false;
-    el("hint").textContent = "스노우볼을 누르면 눈이 다시 흩날려요.";
-    preview(mood);
-  };
   el("keyForm").onsubmit = event => {
     event.preventDefault();
     apiKey = el("apiKey").value.trim();
@@ -125,7 +98,7 @@ function showLetter(text) {
 
 function setBusy(state) {
   busy = state;
-  for (const id of ["showTour","settings","analyze","sentence","example","useOther"]) el(id).disabled = busy;
+  for (const id of ["settings","analyze","sentence","example","useOther"]) el(id).disabled = busy;
   el("analyze").textContent = busy ? "답장 기다리는 중…" : "보내기";
   if (busy) el("feedback").textContent = "";
 }

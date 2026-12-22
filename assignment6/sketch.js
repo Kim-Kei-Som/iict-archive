@@ -13,11 +13,16 @@ let slidePeople = [];
 let waterPeople = [];
 let paperX = [];
 let paperY = [];
+let titleFont;
+let myFont;
+let infoFont;
 
-// 2. 원본 글꼴 파일 없이도 실행되도록 시스템 기본 글꼴을 사용한다.
-let titleFont = "sans-serif"; // 원본 Black Han Sans
-let myFont = "sans-serif"; // 원본 Nanum Pen Script
-let infoFont = "sans-serif"; // 원본 Nanum Gothic
+// 2. 폰트 불러오기
+function preload() {
+  titleFont = loadFont("BlackHanSans-Regular.ttf");
+  myFont = loadFont("NanumPenScript-Regular.ttf");
+  infoFont = loadFont("NanumGothic-Regular.ttf");
+}
 
 // 3. 캔버스 설정
 function setup() {
