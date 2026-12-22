@@ -30,7 +30,7 @@
 
 | 작품 | 소개 | 보고서 |
 | --- | --- | --- |
-| [<img src="./thumbnails/hw6.png" alt="이런 등교 아니면 하고 싶지 않음" width="235">](https://kim-kei-som.github.io/iict-archive/assignment6/) | 퀴즈 1 가산점 과제 · 상상 속 등굣길<br>**[이런 등교 아니면 하고 싶지 않음](https://kim-kei-som.github.io/iict-archive/assignment6/)**<br>아파트에서 미끄럼틀을 타고 내려와 지하철역에서 튜브를 탄다. 매일 다니던 등굣길을 놀이공원으로 바꿨다. | [읽기](./assignment6/README.md) |
+| [<img src="./thumbnails/hw6.png" alt="이런 등교 아니면 하고 싶지 않음" width="235">](https://kim-kei-som.github.io/iict-archive/assignment6/) | 퀴즈 1 가산점 과제 · 이런 게 있다면?<br>**[이런 등교 아니면 하고 싶지 않음](https://kim-kei-som.github.io/iict-archive/assignment6/)**<br>아파트에서 미끄럼틀을 타고 내려와 지하철역에서 튜브를 탄다. 매일 다니던 등굣길을 놀이공원으로 바꿨다. | [읽기](./assignment6/README.md) |
 | [<img src="./thumbnails/hw7.png" alt="크리스마스 스노우볼" width="235">](https://kim-kei-som.github.io/iict-archive/snowglobe/) | 퀴즈 2 가산점 과제 · LLM API 실습<br>**[크리스마스 스노우볼](https://kim-kei-som.github.io/iict-archive/snowglobe/)**<br>오늘 하루를 한 문장으로 적으면 기분에 따라 스노우볼 속 풍경이 바뀌고 짧은 답장이 도착한다. | [읽기](./snowglobe/README.md) |
 
 스노우볼을 실행하려면 본인의 Gemini API 키가 필요하다. 실행 화면에서 입력한 키는 페이지를 새로 고치면 지워진다. 다섯 가지 겨울 풍경은 [보고서](./snowglobe/README.md)에서 볼 수 있다.
@@ -39,7 +39,7 @@
 
 학기 중 가산점 과제로 개인 작품을 모아 GitHub Pages에 올렸다. **퀴즈 2 가산점 과제 1**로 포트폴리오를 다시 정리하면서 새 작품과 팀 프로젝트를 추가하고, 과제별 보고서를 마크다운으로 옮겼다.
 
-비행기와 지하철 유실물 배너는 각 작품의 그림을 바탕으로 이미지 생성 도구를 활용해 만들었다.
+비행기, 폰 케이스, 딱밤, 지하철 유실물 배너는 각 작품을 바탕으로 이미지 생성 도구를 활용해 만들었다.
 
 ## 내 컴퓨터에서 보기
 
