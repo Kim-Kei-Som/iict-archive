@@ -11,7 +11,9 @@
         if (target.getBoundingClientRect().top <= bar.offsetHeight + 35) active = target.id
       }
       if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) {
-        active = location.hash === '#team' && targets[1].getBoundingClientRect().top > bar.offsetHeight - 20 ? 'team' : 'bonus'
+        const requested = targets.find(el => '#' + el.id === location.hash)
+        active = requested && requested.getBoundingClientRect().top >= bar.offsetHeight - 10
+          ? requested.id : targets[targets.length - 1].id
       }
     }
     for (const link of links) {
