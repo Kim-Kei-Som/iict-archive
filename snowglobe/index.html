@@ -3,42 +3,48 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="오늘의 기분을 한 문장으로 보내면 유리구슬 속 풍경이 달라지고 짧은 답장이 도착한다.">
-  <meta name="theme-color" content="#10151f">
+  <meta name="theme-color" content="#0b0c10">
   <title>크리스마스 스노우볼 · 김성철</title>
-  <link rel="stylesheet" href="../style.css">
+  <meta name="description" content="하루를 한 문장으로 적어 보내면 유리구슬 속에 나만의 겨울 풍경이 펼쳐진다.">
+  <meta property="og:title" content="크리스마스 스노우볼 · 김성철">
+  <meta property="og:image" content="https://kim-kei-som.github.io/iict-archive/snowglobe/images/preview.png">
+  <link rel="stylesheet" href="../style.css?v=2">
 </head>
-<body id="top">
-<nav class="wrap bar" aria-label="주 메뉴">
-  <a class="signature" href="../index.html"><i aria-hidden="true"></i>김성철<span> / </span>정보문화기술입문</a>
+<body class="detail" id="top">
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="topbar">
+ <nav class="wrap" aria-label="주 메뉴">
+  <a class="brand" href="../index.html" aria-label="김성철 포트폴리오 홈"><svg viewBox="0 0 36 32" class="logo" aria-hidden="true"><path fill="#ff777a" d="M1 8 12 2v22l-11 6zM15 2l20 14-20 14V20l6-4-6-4z"/></svg>김성철</a>
   <a href="../index.html#personal">개인 과제</a>
-  <a href="../index.html#other">가산점 · 팀</a>
-  <a class="git" href="https://github.com/kim-kei-som/iict-archive">GitHub ↗</a>
-</nav>
-<main>
-  <header class="wrap stage stage7">
-    <div class="info">
-      <p class="term">가산점 과제 2 &nbsp; / &nbsp; LLM API</p>
-      <h1>크리스마스 스노우볼</h1>
-      <p class="hint">다섯 가지 감정 중 하나를 고르고 구슬을 흔들어 보세요. Gemini로 직접 편지를 쓸 때만 본인의 API 키가 필요합니다.</p>
-      <div class="actions"><a class="call" href="play/index.html">스노우볼 열기 ↗</a><a href="#report">보고서 ↓</a></div>
+  <a href="../team/index.html">팀 프로젝트</a>
+  <a href="../snowglobe/index.html">가산점 과제</a>
+  <a class="github" href="https://github.com/kim-kei-som/iict-archive">GitHub <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a>
+ </nav>
+</header>
+<main id="main">
+  <section class="screen p7" style="--image:url('../snowglobe/images/preview.png')">
+   <div class="stage wrap">
+    <div class="story">
+     <p class="byline">가산점 과제 2 · LLM API</p><h1>크리스마스 스노우볼</h1>
+     <p class="help">감정을 골라 구슬을 흔들어 보세요. Gemini에 편지를 보낼 때만 본인의 API 키가 필요합니다.</p>
+     <div class="actions"><a href="play/index.html" class="btn light"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3.7a1.3 1.3 0 0 1 2-.98l13 8.2a1.27 1.27 0 0 1 0 2.16L8 21.3a1.3 1.3 0 0 1-2-1z" stroke="none" fill="currentColor"/></svg>스노우볼 열기</a><a href="#report" class="btn dark"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h6l3 2 3-2h6v15h-6l-3 2-3-2H3zM12 6v15"/></svg>보고서</a></div>
     </div>
-    <div class="piece"><a href="play/index.html"><img class="still" src="images/preview.png" alt="크리스마스 마켓 풍경의 스노우볼 열기"></a></div>
-  </header>
-  <div id="report">
-    <div class="wrap columns">
-      <aside>
-        <h2>작품 보고서</h2>
-        <nav aria-label="보고서 목차"><a href="#part1">한 문장을 보내고 답장 받기</a><a href="#part2">스노우볼 흔들기</a><a href="#part3">제작 과정</a></nav>
-        <a class="md" href="https://github.com/kim-kei-som/iict-archive/blob/main/snowglobe/README.md">GitHub에서 읽기 ↗</a>
-      </aside>
-      <article><blockquote>
-<p>공개 페이지에서는 키 없이 다섯 가지 감정을 골라 볼 수 있다. ‘Gemini로 편지 쓰기’를 누르면 원작처럼 직접 입력한 한 문장으로 답장을 받는다.</p>
-</blockquote>
-<p>오늘의 기분을 한 문장으로 보내면 스노우볼 안에 그 감정에 어울리는 겨울 풍경이 펼쳐지고, 옆에 놓인 편지지에 짧은 답장이 도착한다.</p>
-<p>실습 자료 <code>Lab_LLM</code>의 세 번째 실습인 ‘감정 분석기’를 참고했다. 연말에 맞춰 크리스마스를 주제로 정하고, 구슬 속 다섯 가지 풍경부터 편지지와 크리스마스트리 우표까지 한 화면에 어울리도록 꾸몄다.</p>
-<h2 id="part1">한 문장을 보내고 답장 받기</h2>
-<p>원작에서는 첫 화면에 Gemini API 키를 입력하고 ‘시작하기’를 누른다. ‘나의 한 문장’에 오늘의 기분을 적고 ‘보내기’를 누르면 Gemini가 문장에 담긴 감정을 다섯 가지 중 하나로 분류하고 짧은 답장을 돌려준다. 처음 사용할 때는 ‘예시 넣기’로 문장을 채운 뒤 보내 볼 수 있다.</p>
+    <div class="media"><div class="frame"><a href="play/index.html"><img class="still" src="images/preview.png" alt="크리스마스 마켓 풍경의 스노우볼 열기"></a></div></div>
+   </div>
+  </section>
+  <section class="reading" id="report">
+   <div class="paper wrap"><aside>
+    <h2>작품 보고서</h2>
+    <nav aria-label="목차"><a href="#part1">스노우볼에 편지 보내기</a><a href="#part2">다섯 가지 겨울 풍경</a></nav>
+    <a href="https://github.com/kim-kei-som/iict-archive/blob/main/snowglobe/README.md" class="source">GitHub에서 읽기 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a>
+   </aside>
+   <article><p>종강한 날의 들뜬 기분은 크리스마스 마켓으로, 마음이 가라앉은 날은 눈 내리는 등대로. 오늘 하루를 한 문장으로 적어 보내면 유리구슬 속 풍경이 바뀌고 옆에 놓인 편지지에 짧은 답장이 도착한다.</p>
+<p>수업 자료 <code>Lab_LLM</code>의 세 번째 실습인 ‘감정 분석기’에서 출발했다. 연말에 어울리는 겨울 풍경 다섯 가지를 그리고, 옆에 놓인 편지지에는 크리스마스트리 우표를 붙였다.</p>
+<h2 id="part1">스노우볼에 편지 보내기</h2>
+<p>이 페이지에서는 별도 준비 없이 감정을 하나씩 골라 다섯 가지 풍경을 둘러볼 수 있다. 구슬을 누르면 눈이 다시 흩날린다. 오른쪽 아래 ‘일시 정지’와 ‘재생’으로 움직임을 멈췄다가 다시 볼 수도 있다.</p>
+<p>직접 쓴 문장으로 답장을 받고 싶다면 ‘Gemini로 편지 쓰기’를 누른다. 과제 제출 당시에는 이 단계부터 시작했다. 본인의 Gemini API 키를 입력하고 ‘시작하기’를 누른 뒤, ‘나의 한 문장’에 오늘의 기분을 적어 보낸다. 무슨 말을 쓸지 망설여지면 ‘예시 넣기’로 먼저 해 볼 수 있다.</p>
+<p>Gemini가 문장을 읽고 기쁨, 슬픔, 화남, 불안, 평온 중 가장 가까운 감정을 골라 답장을 쓴다. 고른 감정에 따라 p5.js가 구슬 속 풍경을 바꾼다. 사용 중인 키는 ‘키 변경’에서 바꿀 수 있다.</p>
+<h2 id="part2">다섯 가지 겨울 풍경</h2>
 <table class="art">
 <thead>
 <tr class="header">
@@ -49,15 +55,15 @@
 <tbody>
 <tr class="odd">
 <td><a href="./images/start.jpeg" target="_blank" rel="noopener"><img src="./images/start.jpeg" alt="편지지 옆에 오로라와 크리스마스트리가 보이는 첫 화면" loading="lazy"></a></td>
-<td><a href="./images/market.jpeg" target="_blank" rel="noopener"><img src="./images/market.jpeg" alt="관람차 아래에 크리스마스 마켓이 열리고 편지지에 종강을 축하하는 답장이 나타난 화면" loading="lazy"></a></td>
+<td><a href="./images/market.jpeg" target="_blank" rel="noopener"><img src="./images/market.jpeg" alt="관람차 아래 열린 크리스마스 마켓과 종강을 축하하는 답장" loading="lazy"></a></td>
 </tr>
 <tr class="even">
 <td><strong>슬픔 · 눈 내리는 등대</strong></td>
 <td><strong>화남 · 크리스마스 특급열차</strong></td>
 </tr>
 <tr class="odd">
-<td><a href="./images/lighthouse.jpeg" target="_blank" rel="noopener"><img src="./images/lighthouse.jpeg" alt="눈 덮인 절벽 위 등대가 밤바다를 비추는 모습" loading="lazy"></a></td>
-<td><a href="./images/train.jpeg" target="_blank" rel="noopener"><img src="./images/train.jpeg" alt="붉은 증기기관차가 설산 앞 아치교를 건너는 모습" loading="lazy"></a></td>
+<td><a href="./images/lighthouse.jpeg" target="_blank" rel="noopener"><img src="./images/lighthouse.jpeg" alt="눈 덮인 절벽 위에서 밤바다를 비추는 등대" loading="lazy"></a></td>
+<td><a href="./images/train.jpeg" target="_blank" rel="noopener"><img src="./images/train.jpeg" alt="설산 앞 아치교를 건너는 붉은 증기기관차" loading="lazy"></a></td>
 </tr>
 <tr class="even">
 <td><strong>불안 · 자정의 시계탑</strong></td>
@@ -69,15 +75,15 @@
 </tr>
 </tbody>
 </table>
-<h2 id="part2">스노우볼 흔들기</h2>
-<p>스노우볼을 클릭하면 눈이 다시 흩날린다. 화면 오른쪽 아래의 ‘일시 정지’와 ‘재생’으로 움직임을 멈추거나 다시 볼 수 있다. 원작에서는 옆의 ‘키 변경’ 버튼으로 사용 중인 API 키를 바꿀 수 있다.</p>
-<h2 id="part3">제작 과정</h2>
-<p>작품을 만들 때 GPT를 활용했다. 주로 화면의 세부 배치를 정하고 이미지 요소를 제작해 화면에 구현하는 데 도움을 받았다.</p>
+<p>화면 구성을 다듬고, 그림을 만들어 코드로 옮기는 과정에서 GPT의 도움을 받았다.</p>
 <p><a href="./play/sketch.js">스케치 코드</a> · <a href="./play/winter.js">풍경과 애니메이션</a></p>
-</article>
-    </div>
+</article></div>
+  </section>
+  <div class="wrap other"><a href="../index.html#personal" class="source"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h7v6H3zM14 4h7v6h-7zM3 14h7v6H3zM14 14h7v6h-7z"/></svg>전체 작품</a>
+   <a href="../assignment1/index.html"><span>다음 작품</span><strong>비행기 창가에서</strong><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></a>
   </div>
-  <div class="wrap"><a class="next" href="../team/index.html"><span>다음 작품 &nbsp; / &nbsp; Team Project</span><strong>나는 오늘 상사를 묻었다 →</strong></a></div>
-</main>
-<footer class="bar wrap"><span>김성철 &nbsp;·&nbsp; 2026년 2학기</span><a href="../index.html#personal">작품 목록</a><a href="#top">맨 위로 ↑</a></footer>
-</body></html>
+ </main>
+<footer class="wrap"><div>김성철 <span>정보문화기술입문 &nbsp;·&nbsp; 2026년 2학기</span></div>
+ <a href="https://github.com/kim-kei-som/iict-archive">GitHub <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a><a href="#top">맨 위로 ↑</a></footer>
+</body>
+</html>

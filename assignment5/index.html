@@ -3,27 +3,33 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="지하철에 남겨진 유실물 다섯 가지를 접수 건수에 따라 키가 다른 캐릭터로 그렸다.">
-  <meta name="theme-color" content="#10151f">
+  <meta name="theme-color" content="#0b0c10">
   <title>주인님을 찾습니다 · 김성철</title>
-  <link rel="stylesheet" href="../style.css">
+  <meta name="description" content="지하철에 두고 내린 가방이 주인에게 꼭 하고 싶었던 말이 있다.">
+  <meta property="og:title" content="주인님을 찾습니다 · 김성철">
+  <meta property="og:image" content="https://kim-kei-som.github.io/iict-archive/thumbnails/hw5.png">
+  <link rel="stylesheet" href="../style.css?v=2">
 </head>
-<body id="top">
-<nav class="wrap bar" aria-label="주 메뉴">
-  <a class="signature" href="../index.html"><i aria-hidden="true"></i>김성철<span> / </span>정보문화기술입문</a>
+<body class="detail" id="top">
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="topbar">
+ <nav class="wrap" aria-label="주 메뉴">
+  <a class="brand" href="../index.html" aria-label="김성철 포트폴리오 홈"><svg viewBox="0 0 36 32" class="logo" aria-hidden="true"><path fill="#ff777a" d="M1 8 12 2v22l-11 6zM15 2l20 14-20 14V20l6-4-6-4z"/></svg>김성철</a>
   <a href="../index.html#personal">개인 과제</a>
-  <a href="../index.html#other">가산점 · 팀</a>
-  <a class="git" href="https://github.com/kim-kei-som/iict-archive">GitHub ↗</a>
-</nav>
-<main>
-  <header class="wrap stage stage5">
-    <div class="info">
-      <p class="term">개인 과제 5 &nbsp; / &nbsp; Visualization</p>
-      <h1>주인님을 찾습니다</h1>
-      <p class="hint">물건을 클릭하면 주인에게 남긴 말을 볼 수 있어요. 아무 키나 누르면 처음으로 돌아갑니다.</p>
-      <div class="actions"><a href="#report" class="call">보고서 읽기 ↓</a></div>
+  <a href="../team/index.html">팀 프로젝트</a>
+  <a href="../snowglobe/index.html">가산점 과제</a>
+  <a class="github" href="https://github.com/kim-kei-som/iict-archive">GitHub <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a>
+ </nav>
+</header>
+<main id="main">
+  <section class="screen p5" style="--image:url('../thumbnails/hw5.png')">
+   <div class="stage wrap">
+    <div class="story">
+     <p class="byline">개인 과제 05 · 데이터 시각화</p><h1>주인님을 찾습니다</h1>
+     <p class="help">의자에 앉은 물건을 하나씩 눌러 보세요. 아무 키나 누르면 처음으로 돌아갑니다.</p>
+     <div class="actions"><a href="#report" class="btn light"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h6l3 2 3-2h6v15h-6l-3 2-3-2H3zM12 6v15"/></svg>보고서 읽기</a></div>
     </div>
-    <div class="piece"><iframe title="주인님을 찾습니다 p5.js 실행 화면" style="--w:600px;--ratio:1.0714286" srcdoc="&lt;!doctype html&gt;&lt;html lang=&quot;ko&quot;&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;title&gt;주인님을 찾습니다&lt;/title&gt;
+    <div class="media"><div class="frame"><iframe title="주인님을 찾습니다 p5.js 실행 화면" style="--w:600px;--ratio:1.0714286" srcdoc="&lt;!doctype html&gt;&lt;html lang=&quot;ko&quot;&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;title&gt;주인님을 찾습니다&lt;/title&gt;
 &lt;style&gt;html,body,main{margin:0;width:100%;height:100%;overflow:hidden}canvas{width:100%!important;height:100%!important;display:block}&lt;/style&gt;
 &lt;main&gt;&lt;/main&gt;&lt;script src=&quot;../assets/p5.min.js&quot;&gt;&lt;/script&gt;
 &lt;script src=&quot;sketch.js&quot;&gt;&lt;/script&gt;&lt;script&gt;
@@ -70,29 +76,29 @@ if (document.baseURI.startsWith(&quot;file:&quot;)) {
 
 ; };
 }
-&lt;/script&gt;&lt;/html&gt;"></iframe></div>
-  </header>
-  <div id="report">
-    <div class="wrap columns">
-      <aside>
-        <h2>작품 보고서</h2>
-        <nav aria-label="보고서 목차"><a href="#part1">물건을 누르면 울어요</a><a href="#part2">몸통의 높이로 읽는 접수 건수</a><a href="#part3">구현과 실행</a><a href="#part4">데이터 출처</a></nav>
-        <a class="md" href="https://github.com/kim-kei-som/iict-archive/blob/main/assignment5/README.md">GitHub에서 읽기 ↗</a>
-      </aside>
-      <article><blockquote>
+&lt;/script&gt;&lt;/html&gt;"></iframe></div><div class="media-tools"><button id="again"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10a8.2 8.2 0 1 1 1 7M4 4v6h6"/></svg>처음부터</button><button id="zoom" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9V3h6M15 3h6v6M21 15v6h-6M9 21H3v-6"/></svg><span>크게 보기</span></button></div></div>
+   </div>
+  </section>
+  <section class="reading" id="report">
+   <div class="paper wrap"><aside>
+    <h2>작품 보고서</h2>
+    <nav aria-label="목차"><a href="#part1">가방이 우는 이유</a><a href="#part2">키가 클수록 많이 잃어버린 물건</a><a href="#part3">클릭한 자리 찾기</a><a href="#part4">자료 출처</a></nav>
+    <a href="https://github.com/kim-kei-som/iict-archive/blob/main/assignment5/README.md" class="source">GitHub에서 읽기 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a>
+   </aside>
+   <article><blockquote>
 <p>저희도 같이 내렸어야 하는 거 아닌가요...</p>
 </blockquote>
-<p>지하철에서 주인만 내리고 물건이 남았다면, 남겨진 물건은 무슨 생각을 할까? 2025년 서울교통공사에 가장 많이 접수된 유실물 다섯 가지를 지하철 의자에 나란히 앉혔다. 축 처진 팔과 눈썹을 그려 넣고, 공책에 쓴 듯한 제목 아래에는 물건들이 주인에게 하고 싶은 말을 적었다.</p>
-<p><a href="./images/lost.png" target="_blank" rel="noopener"><img src="./images/lost.png" alt="지갑, 의류, 가방, 휴대전화, 귀중품이 접수 건수 순으로 의자에 앉아 있는 첫 화면" loading="lazy"></a></p>
-<h2 id="part1">물건을 누르면 울어요</h2>
-<p>가운데 가방을 클릭하면 몸통이 파랗게 바뀌고 눈 아래로 눈물 두 줄이 흘러내린다. 가방이 주인을 애타게 기다리는 이유도 그때 알 수 있다.</p>
+<p>지하철에 두고 내린 물건들이 말을 할 수 있다면 주인에게 뭐라고 할까? 2025년 서울교통공사에 가장 많이 접수된 유실물 다섯 가지를 지하철 의자에 나란히 앉혔다. 팔과 눈썹을 축 늘어뜨리고, 공책에 끄적인 듯한 제목 아래에 저마다의 사연을 적었다.</p>
+<p><a href="./images/lost.png" target="_blank" rel="noopener"><img src="./images/lost.png" alt="왼쪽부터 지갑, 의류, 가방, 휴대전화, 귀중품이 나란히 앉은 첫 화면" loading="lazy"></a></p>
+<h2 id="part1">가방이 우는 이유</h2>
+<p>가운데 가방을 클릭하면 몸이 파랗게 바뀌고 두 눈에서 눈물이 뚝뚝 떨어진다. 가방이 주인을 애타게 기다리는 데는 다 이유가 있다.</p>
 <blockquote>
 <p>저 안에 내일 제출할 과제 있는데요.</p>
 </blockquote>
-<p><a href="./images/bag.png" target="_blank" rel="noopener"><img src="./images/bag.png" alt="가방을 선택하자 몸통이 파랗게 바뀌고 눈물과 대사가 나타난 화면" loading="lazy"></a></p>
-<p>다른 칸을 클릭하면 그 물건의 대사로 바뀐다. 키보드에서 아무 키나 누르면 처음 화면으로 돌아간다. 물건의 표정과 대사는 장면에 맞춰 지어냈다.</p>
-<h2 id="part2">몸통의 높이로 읽는 접수 건수</h2>
-<p>모든 물건은 같은 의자에 앉아 있다. 접수 건수가 가장 많은 지갑의 몸통을 200픽셀로 정하고, 나머지 물건의 높이는 건수에 비례하도록 <code>map()</code>으로 계산했다. 가방과 휴대전화는 접수 건수가 696건 차이라서 몸통 높이도 약 4픽셀밖에 차이 나지 않는다. 두 물건을 구분해서 읽을 수 있도록 각각의 이모지 위에 건수를 적었다.</p>
+<p><a href="./images/bag.png" target="_blank" rel="noopener"><img src="./images/bag.png" alt="가방을 누르면 눈물이 흐르고 대사가 바뀐다" loading="lazy"></a></p>
+<p>다른 물건을 누르면 그 물건의 사연이 나온다. 아무 키나 누르면 처음으로 돌아간다. 표정과 대사는 각 물건에 어울리게 지어냈다.</p>
+<h2 id="part2">키가 클수록 많이 잃어버린 물건</h2>
+<p>가장 많이 접수된 지갑의 키를 200픽셀로 잡았다. 나머지 물건은 접수 건수에 비례해 키가 작아지도록 <code>map()</code>으로 높이를 구했다. 가방과 휴대전화는 696건 차이라 키도 4픽셀 정도밖에 차이 나지 않는다. 눈으로 비교하기 어려운 경우를 고려해 이모지 위에 건수를 함께 적었다.</p>
 <table>
 <thead>
 <tr class="header">
@@ -129,17 +135,45 @@ if (document.baseURI.startsWith(&quot;file:&quot;)) {
 </tr>
 </tbody>
 </table>
-<p>2025년 서울교통공사 전체 유실물 접수 건수는 <strong>167,738건</strong>이다. 이 중 상위 다섯 품목의 합계는 <strong>115,305건</strong>이다. 서울교통공사가 발표한 유실물 통계에서 이 다섯 품목의 수치를 JSON 파일로 옮겼다.</p>
-<h2 id="part3">구현과 실행</h2>
-<p><code>preload()</code>에서 <code>loadJSON()</code>으로 데이터를 읽고, <code>setup()</code>에서 가장 큰 접수 건수를 찾는다. 600 × 560픽셀 캔버스를 가로로 다섯 칸으로 나눠 한 칸에 물건 하나씩 그렸다.</p>
-<p>클릭한 위치의 가로 좌표를 한 칸의 너비인 120으로 나누고 소수점 아래를 버리면 선택한 물건의 배열 번호를 구할 수 있다. 선택한 뒤에는 <code>tearLength</code>를 매 프레임 0.5픽셀씩 늘리다가 25픽셀을 넘으면 다시 8픽셀로 되돌린다. 눈물이 흘러도 건수를 나타내는 몸통 높이는 그대로다.</p>
-<p><a href="https://editor.p5js.org/">p5.js 웹 에디터</a>에서 새 프로젝트를 만들고 <a href="./sketch.js">sketch.js</a>의 코드를 붙여 넣는다. <a href="./lost_items.json">lost_items.json</a>을 <code>sketch.js</code>와 같은 위치에 올린 뒤 실행 버튼을 누른다.</p>
-<h2 id="part4">데이터 출처</h2>
-<p>서울교통공사, <a href="https://www.kric.go.kr/jsp/board/portal/sub01/railNewsDetail.jsp?p_id1=M01060101&amp;p_id2=697380&amp;p_id3=2026.03.26">서울지하철 유실물 연 16만 건…가장 많이 잃어버리는 물건은 ‘지갑’</a>, 철도산업정보센터, 2026년 3월 26일 게시.</p>
-</article>
-    </div>
+<p>2025년 서울교통공사에 접수된 유실물은 총 <strong>167,738건</strong>이다. 이 중 위 다섯 품목이 <strong>115,305건</strong>을 차지한다. 서울교통공사가 발표한 통계에서 다섯 품목의 수치를 JSON 파일로 옮겼다.</p>
+<h2 id="part3">클릭한 자리 찾기</h2>
+<p><code>preload()</code>에서 <code>loadJSON()</code>으로 데이터를 불러오고, <code>setup()</code>에서 가장 큰 접수 건수를 찾는다. 600 × 560픽셀 캔버스를 가로로 다섯 칸으로 나누면 한 칸이 120픽셀이다. 클릭한 지점의 가로 좌표를 120으로 나누고 소수점 아래를 버리면 배열에서 몇 번째 물건을 골랐는지 알 수 있다.</p>
+<p>눈물의 길이인 <code>tearLength</code>는 매 프레임 0.5픽셀씩 늘어난다. 25픽셀을 넘으면 다시 8픽셀로 돌아간다. 울고 있을 때도 접수 건수를 비교할 수 있도록 키는 그대로 뒀다.</p>
+<p><a href="https://editor.p5js.org/">p5.js 웹 에디터</a>에서 직접 실행하려면 새 프로젝트에 <a href="./sketch.js">sketch.js</a>의 코드를 붙여 넣고 <a href="./lost_items.json">lost_items.json</a>을 같은 폴더에 올리면 된다.</p>
+<h2 id="part4">자료 출처</h2>
+<p>서울교통공사, <a href="https://www.kric.go.kr/jsp/board/portal/sub01/railNewsDetail.jsp?p_id1=M01060101&amp;p_id2=697380&amp;p_id3=2026.03.26">서울지하철 유실물 연 16만 건…가장 많이 잃어버리는 물건은 ‘지갑’</a>, 철도산업정보센터, 2026년 3월 26일.</p>
+</article></div>
+  </section>
+  <div class="wrap other"><a href="../index.html#personal" class="source"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h7v6H3zM14 4h7v6h-7zM3 14h7v6H3zM14 14h7v6h-7z"/></svg>전체 작품</a>
+   <a href="../assignment6/index.html"><span>다음 작품</span><strong>이런 등교 아니면 하고 싶지 않음</strong><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></a>
   </div>
-  <div class="wrap"><a class="next" href="../assignment6/index.html"><span>다음 작품 &nbsp; / &nbsp; What If It Existed?</span><strong>이런 등교 아니면 하고싶지 않음 →</strong></a></div>
-</main>
-<footer class="bar wrap"><span>김성철 &nbsp;·&nbsp; 2026년 2학기</span><a href="../index.html#personal">작품 목록</a><a href="#top">맨 위로 ↑</a></footer>
-</body></html>
+ </main><script>
+const box = document.querySelector('.media')
+const frame = box.querySelector('iframe')
+const zoom = document.getElementById('zoom')
+const reload = document.getElementById('again')
+if (reload) reload.onclick = () => { frame.srcdoc = frame.srcdoc }
+function expand(on) {
+  box.classList.toggle('full',on)
+  document.body.classList.toggle('locked',on)
+  zoom.setAttribute('aria-expanded',on)
+  zoom.querySelector('span').textContent = on ? '닫기' : '크게 보기'
+  document.querySelectorAll('.topbar,.story,.reading,.other,footer,.skip').forEach(el => el.inert = on)
+  if (on) frame.focus()
+  else zoom.focus()
+}
+zoom.onclick = () => expand(!box.classList.contains('full'))
+function escapeView(e) {
+  if (e.key === 'Escape' && box.classList.contains('full')) expand(false)
+}
+document.addEventListener('keydown',escapeView)
+function bindKeys() {
+  try { frame.contentWindow.addEventListener('keydown', escapeView) } catch {}
+}
+bindKeys()
+frame.addEventListener('load',bindKeys)
+</script>
+<footer class="wrap"><div>김성철 <span>정보문화기술입문 &nbsp;·&nbsp; 2026년 2학기</span></div>
+ <a href="https://github.com/kim-kei-som/iict-archive">GitHub <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a><a href="#top">맨 위로 ↑</a></footer>
+</body>
+</html>

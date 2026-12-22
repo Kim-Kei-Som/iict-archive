@@ -3,62 +3,67 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="무사히 퇴근하려는 직장인의 하루를 다섯 가지 결말로 기획했다.">
-  <meta name="theme-color" content="#10151f">
-  <title>나는 오늘 상사를 묻었다 · 게임 기획안 · 김성철</title>
-  <link rel="stylesheet" href="../style.css">
+  <meta name="theme-color" content="#0b0c10">
+  <title>나는 오늘 상사를 묻었다 (게임 기획안) · 김성철</title>
+  <meta name="description" content="출근길부터 스트레스가 쌓인다. 오늘은 무사히 퇴근할 수 있을까?">
+  <meta property="og:title" content="나는 오늘 상사를 묻었다 (게임 기획안) · 김성철">
+  <meta property="og:image" content="https://kim-kei-som.github.io/iict-archive/thumbnails/hw4.png">
+  <link rel="stylesheet" href="../style.css?v=2">
 </head>
-<body id="top">
-<nav class="wrap bar" aria-label="주 메뉴">
-  <a class="signature" href="../index.html"><i aria-hidden="true"></i>김성철<span> / </span>정보문화기술입문</a>
+<body class="detail" id="top">
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="topbar">
+ <nav class="wrap" aria-label="주 메뉴">
+  <a class="brand" href="../index.html" aria-label="김성철 포트폴리오 홈"><svg viewBox="0 0 36 32" class="logo" aria-hidden="true"><path fill="#ff777a" d="M1 8 12 2v22l-11 6zM15 2l20 14-20 14V20l6-4-6-4z"/></svg>김성철</a>
   <a href="../index.html#personal">개인 과제</a>
-  <a href="../index.html#other">가산점 · 팀</a>
-  <a class="git" href="https://github.com/kim-kei-som/iict-archive">GitHub ↗</a>
-</nav>
-<main>
-  <header class="wrap stage stage4">
-    <div class="info">
-      <p class="term">개인 과제 4 &nbsp; / &nbsp; Idea Market</p>
-      <h1>나는 오늘 상사를 묻었다</h1>
-      <p class="hint">엘리베이터부터 상사까지, 오늘 내 멘탈은 얼마나 버틸까?</p>
-      <div class="actions"><a class="call" href="#report">기획안 읽기 ↓</a><a href="../team/index.html">완성한 팀 게임 →</a></div>
+  <a href="../team/index.html">팀 프로젝트</a>
+  <a href="../snowglobe/index.html">가산점 과제</a>
+  <a class="github" href="https://github.com/kim-kei-som/iict-archive">GitHub <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a>
+ </nav>
+</header>
+<main id="main">
+  <section class="screen p4" style="--image:url('../thumbnails/hw4.png')">
+   <div class="stage wrap">
+    <div class="story">
+     <p class="byline">개인 과제 04 · 아이디어 마켓</p><h1>나는 오늘 <br>상사를 묻었다</h1>
+     <p class="help">직장인의 하루를 게임으로 기획했습니다. 결말은 다섯 가지입니다.</p>
+     <div class="actions"><a href="#report" class="btn light"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h6l3 2 3-2h6v15h-6l-3 2-3-2H3zM12 6v15"/></svg>기획안 읽기</a><a href="../team/index.html" class="btn dark"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3.7a1.3 1.3 0 0 1 2-.98l13 8.2a1.27 1.27 0 0 1 0 2.16L8 21.3a1.3 1.3 0 0 1-2-1z" stroke="none" fill="currentColor"/></svg>완성한 게임</a></div>
     </div>
-    <div class="piece"><a href="#report"><img class="still" src="images/commute.jpeg" alt="아이디어 마켓 기획안 읽기"></a></div>
-  </header>
-  <div id="report">
-    <div class="wrap columns">
-      <aside>
-        <h2>게임 기획안</h2>
-        <nav aria-label="보고서 목차"><a href="#part1">출근길부터 회사까지</a><a href="#part2">같은 하루, 여러 가지 결말</a><a href="#part3">구현 계획</a></nav>
-        <a class="md" href="https://github.com/kim-kei-som/iict-archive/blob/main/assignment4/README.md">GitHub에서 읽기 ↗</a>
-      </aside>
-      <article><blockquote>
+    <div class="media"><div class="frame"><a href="#report"><img class="still" src="images/commute.jpeg" alt="아이디어 마켓 기획안 읽기"></a></div></div>
+   </div>
+  </section>
+  <section class="reading" id="report">
+   <div class="paper wrap"><aside>
+    <h2>게임 기획안</h2>
+    <nav aria-label="목차"><a href="#part1">엘리베이터에서 사무실까지</a><a href="#part2">다섯 가지 결말</a><a href="#part3">구현 계획</a></nav>
+    <a href="https://github.com/kim-kei-som/iict-archive/blob/main/assignment4/README.md" class="source">GitHub에서 읽기 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a>
+   </aside>
+   <article><blockquote>
 <p>퇴근까지만 참자. 엘리베이터부터 상사까지, 오늘 내 멘탈은 얼마나 버틸까?</p>
 </blockquote>
 <p><a href="./images/commute.jpeg" target="_blank" rel="noopener"><img src="./images/commute.jpeg" alt="해 질 무렵 가방을 멘 채 지하철역 앞에 서 있는 직장인" loading="lazy"></a></p>
-<p>매일 출근하는 직장인의 하루를 선택형 게임으로 기획했다. 목표는 무사히 퇴근하는 것. 집 앞 엘리베이터를 기다릴 때부터 상사에게 질문할 때까지, 사소한 선택과 우연한 사건이 쌓이면서 스트레스 지수가 달라진다.</p>
-<h2 id="part1">출근길부터 회사까지</h2>
-<p><a href="./images/story.png" target="_blank" rel="noopener"><img src="./images/story.png" alt="엘리베이터와 지하철, 상사와 동료의 선택 장면" loading="lazy"></a></p>
-<p><strong>엘리베이터</strong> 앞에서는 타이밍에 맞춰 버튼을 눌러야 한다. 택배 기사님과 함께 타거나 엘리베이터가 고장 나는 일도 생긴다.</p>
-<p><strong>지하철</strong>에서는 자리를 양보할지 결정한다. 열차가 연착되거나 역의 에스컬레이터가 고장 나는 일은 내가 잘해도 피할 수 없다.</p>
-<p><strong>회사</strong>에서는 상사의 기분을 살피며 질문할 타이밍을 고른다. 물어보면 “그걸 질문이라고 해?”라는 말을 듣고, 그냥 진행하면 “그걸 왜 안 물어보고 해?”라는 말을 들을 수도 있다.</p>
-<p>동료에게 업무를 넘기면 내 스트레스는 줄어든다. 그때 동료의 스트레스도 함께 기록한다. 당장 내 일이 줄었다고 해서 좋은 결말이 보장되지는 않는다.</p>
-<h2 id="part2">같은 하루, 여러 가지 결말</h2>
-<p><a href="./images/endings.png" target="_blank" rel="noopener"><img src="./images/endings.png" alt="기본 엔딩 세 가지와 히든 엔딩 두 가지의 시안" loading="lazy"></a></p>
-<p>세 가지 기본 엔딩은 나와 동료의 스트레스 지수에 따라 갈린다. 여기에 승진하거나, 퇴사 후 배우로 데뷔하는 히든 엔딩 두 가지를 더했다.</p>
-<p><a href="../team/index.html">B조가 완성한 게임과 소개 영상 보기</a></p>
+<p>일을 시작하기도 전에 출근길에서 진이 다 빠지는 날이 있다. 그런 날에도 무사히 퇴근할 수 있을까? 아이디어 마켓에서 직장인의 하루를 소재로 한 선택형 게임을 제안했다. 집을 나선 순간부터 사소한 선택 하나, 뜻밖의 사건 하나에 스트레스 지수가 오르내린다.</p>
+<h2 id="part1">엘리베이터에서 사무실까지</h2>
+<p><a href="./images/story.png" target="_blank" rel="noopener"><img src="./images/story.png" alt="엘리베이터와 지하철에서 겪는 일, 상사와 동료 앞에서 마주하는 선택" loading="lazy"></a></p>
+<p>집 앞에서는 때를 맞춰 엘리베이터 버튼을 누른다. 택배 기사님과 함께 타게 될 수도 있고, 하필 오늘 엘리베이터가 고장 날 수도 있다. 지하철에선 자리를 양보할지 고민한다. 열차가 늦게 오거나 역의 에스컬레이터가 멈추는 건 순전히 운이다.</p>
+<p>회사에 도착하면 상사에게 언제 질문할지 눈치를 살핀다. 물어보면 “그걸 질문이라고 해?”, 혼자 알아서 하면 “그걸 왜 안 물어보고 해?”라는 말이 돌아온다.</p>
+<p>동료에게 일을 넘기는 방법도 있다. 내 스트레스는 줄어들지만 동료의 스트레스도 따로 기록해 둔다. 퇴근할 때쯤엔 이 선택이 어떤 결과를 불러왔는지 알게 된다.</p>
+<h2 id="part2">다섯 가지 결말</h2>
+<p><a href="./images/endings.png" target="_blank" rel="noopener"><img src="./images/endings.png" alt="무사 퇴근, 상사 매장, 동료의 역매장과 두 가지 히든 엔딩" loading="lazy"></a></p>
+<p>나와 동료의 스트레스 지수에 따라 무사히 퇴근하거나, 상사를 묻거나, 거꾸로 동료에게 묻힌다. 이 세 가지 결말에 승진과 퇴사 후 배우 데뷔까지 두 가지 히든 엔딩을 더했다.</p>
 <h2 id="part3">구현 계획</h2>
-<ul>
-<li><code>myStress</code> 등 변수에 스트레스 지수, 동료와의 관계, 행동 기록을 저장한다. 선택의 성공과 실패, 마지막 엔딩은 조건문으로 판정한다.</li>
-<li>스트레스 지수를 갱신하는 함수와 장면을 전환하는 함수를 따로 둔다. 버튼을 클릭할 수 있는 시간을 제한하고, 시간이 지나면 다음 장면으로 넘어간다.</li>
-<li>엘리베이터 고장과 지하철 연착은 무작위로 발생하게 한다. 스트레스 막대와 표정, 효과음으로 선택의 결과를 보여 준다.</li>
-</ul>
-<p>수업 예제 중 클릭과 제한 시간은 <code>Circle Clicker</code>, 이동 범위는 <code>Constrain</code>, 조건 판정은 <code>Conditions</code>를 참고할 계획이다.</p>
-<p>이 글은 아이디어 마켓에 제출한 기획안이다. 게임 화면과 엔딩 시안은 GPT로 제작했다. 기획 당시 코드 작성과 오류 수정, 필요시 컷신 제작에도 AI를 활용할 계획을 세웠다.</p>
-</article>
-    </div>
+<p><code>myStress</code>를 비롯한 변수에 스트레스 지수와 동료와의 관계, 그날의 행동을 기록한다. 각 장면에서 선택에 성공했는지, 마지막에 어떤 결말을 보여 줄지는 조건문으로 가린다.</p>
+<p>스트레스를 계산하는 함수와 장면을 바꾸는 함수는 따로 둔다. 정해진 시간 안에 버튼을 누르지 않으면 다음 장면으로 넘어간다. 엘리베이터 고장이나 지하철 연착은 무작위로 일어난다. 선택의 결과는 스트레스 막대와 주인공의 표정, 효과음으로 보여 준다.</p>
+<p>수업 예제 중 클릭과 제한 시간은 <code>Circle Clicker</code>, 이동 범위는 <code>Constrain</code>, 조건 판정은 <code>Conditions</code>를 참고하기로 했다.</p>
+<p>게임 화면과 엔딩 시안은 GPT로 만들었다. 기획 당시에는 코드 작성과 오류 수정에 AI를 활용하고, 필요한 경우 장면 사이에 들어갈 영상도 AI로 제작할 계획이었다.</p>
+<p><a href="../team/index.html">B조가 완성한 게임과 소개 영상 보기</a></p>
+</article></div>
+  </section>
+  <div class="wrap other"><a href="../index.html#personal" class="source"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h7v6H3zM14 4h7v6h-7zM3 14h7v6H3zM14 14h7v6h-7z"/></svg>전체 작품</a>
+   <a href="../assignment5/index.html"><span>다음 작품</span><strong>주인님을 찾습니다</strong><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></a>
   </div>
-  <div class="wrap"><a class="next" href="../assignment5/index.html"><span>다음 작품 &nbsp; / &nbsp; Visualization</span><strong>주인님을 찾습니다 →</strong></a></div>
-</main>
-<footer class="bar wrap"><span>김성철 &nbsp;·&nbsp; 2026년 2학기</span><a href="../index.html#personal">작품 목록</a><a href="#top">맨 위로 ↑</a></footer>
-</body></html>
+ </main>
+<footer class="wrap"><div>김성철 <span>정보문화기술입문 &nbsp;·&nbsp; 2026년 2학기</span></div>
+ <a href="https://github.com/kim-kei-som/iict-archive">GitHub <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a><a href="#top">맨 위로 ↑</a></footer>
+</body>
+</html>
